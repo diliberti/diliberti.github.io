@@ -191,6 +191,38 @@ main > .card__wrapper {
   width: 600px;
 }
 
+/* Homepage only. The wrapper isolates these glyphs behind its frame (z-index: -1). */
+.card__glyph {
+  display: none;
+}
+
+@media screen and (min-width: 701px) and (forced-colors: none) {
+  .card__glyph {
+    display: block;
+    position: absolute;
+    z-index: -2;
+    pointer-events: none;
+    /* Fit the side margin, allowing 28px for the frame and 16px of space. */
+    max-width: calc(50vw - 50% - 44px);
+    height: auto;
+    transform: translate(var(--offset)) rotate(-22deg);
+  }
+
+  .card__glyph--gothenburg {
+    top: -28px;
+    right: -28px;
+    width: 218.35px;
+    --offset: 73.10%, -47.28%;
+  }
+
+  .card__glyph--yoneda {
+    bottom: -28px;
+    left: -28px;
+    width: 219.62px;
+    --offset: -91.07%, 18.41%;
+  }
+}
+
 .home ul {
   margin: 40px 0;
 }

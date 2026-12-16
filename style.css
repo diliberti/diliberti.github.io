@@ -88,8 +88,9 @@ ul {
   margin: 0;
 }
 
-.ul__links p:last-of-type {
-  font-size: 10px;
+.ul__links p + p {
+  font-size: 0.875rem;
+  text-align: left;
 }
 
 a, a:hover, a:visited {
@@ -130,13 +131,13 @@ body h3 a:hover {
 
 /* Page widths, title rows, and the shared frame */
 main.page {
-  width: 700px;
+  width: min(700px, calc(100% - 72px));
   height: auto;
   margin: 80px auto 0 auto;
 }
 
 main.lpage {
-  width: 800px;
+  width: min(800px, calc(100% - 72px));
   height: auto;
   margin: 80px auto 0 auto;
 }
@@ -174,6 +175,10 @@ main.lpage::before {
 }
 
 /* Homepage layout and link states */
+.home .signature > a {
+  font-family: "Snell Roundhand";
+}
+
 body.home__body {
   min-height: 100%;
   height: 100%;
@@ -341,6 +346,74 @@ body .expandable__content a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+}
+
+/* Shared page and list details */
+.centred { text-align: center; margin: 1.3rem auto; }
+.underline { text-decoration: underline; }
+.aside { float: right; margin-left: .5em; }
+.ongoing { color: salmon; }
+.notice { color: #355d27; }
+.community { margin: 1.1rem 0; }
+.community::after, .expandable__content li::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+main { overflow-wrap: anywhere; }
+.page__container img, .page__container iframe {
+  max-width: 100%;
+  border: none;
+}
+.page__container img { height: auto; }
+.page__container, .card__description, .card__image { min-width: 0; }
+body:has(.page), body:has(.lpage) { padding-bottom: 4rem; }
+ul.fa-ul { padding-left: 0; }
+.expandable__content li p:only-of-type { margin-bottom: .6rem; }
+
+/* Shared course tables. Keep each table inside the card on narrow screens. */
+.table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1rem auto;
+}
+.table-wrap:focus-visible { outline: 2px solid var(--focus-color); }
+.course table {
+  border-collapse: collapse;
+  margin: 0 auto;
+  text-align: left;
+  overflow-wrap: normal;
+}
+.course th, .course td { padding: .625rem .32rem; vertical-align: top; }
+.course .seminar { border-spacing: 6px; border-collapse: separate; }
+.course .seminar :is(td, th) { padding: 1px; }
+.course table:not(.seminar) {
+  font: 16px/1.2 Arial, sans-serif;
+  color: #002b36;
+  background-color: #F9CDAD;
+  border: 1px solid #C44D58;
+}
+.course table:not(.seminar) th { font-weight: normal; }
+.course table:not(.seminar) .col-materials { background-color: #FFA4A0; }
+.course .meetings :is(td, th) { border: 1px solid #C44D58; }
+.course .col-materials a, .course .col-reference a { display: inline-block; }
+.course .col-number, .course .col-date { white-space: nowrap; }
+.course .lectures:not(.seminar) .col-title { min-width: 10em; }
+.course .lectures:not(.seminar) .col-materials { min-width: 4.5em; }
+.course .lectures:not(.seminar) .col-reference { min-width: 6em; }
+.course .lectures.seminar .col-title { min-width: 10em; }
+.course.model-theory table:not(.seminar) { font-size: 14px; }
+.course.model-theory .col-title { background-color: #FFA4A0; }
+@media (prefers-color-scheme: dark) {
+  .course table:not(.seminar) {
+    background-color: #36251f;
+    color: var(--text-color);
+    border-color: var(--content-border);
+  }
+  .course table:not(.seminar) .col-materials,
+  .course.model-theory .col-title { background-color: #4a2d29; }
+  .course .meetings :is(td, th) { border-color: var(--content-border); }
+  .notice { color: #aed09f; }
 }
 
 /* Small-screen layout and frame spacing */

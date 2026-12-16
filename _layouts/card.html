@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<main class="home">
+  <div class="card__wrapper">
+    {% if page.layout == 'home' %}
+      <img class="card__glyph card__glyph--gothenburg" src="glyphs/gothenburg.svg" alt="">
+      <img class="card__glyph card__glyph--yoneda" src="glyphs/yoneda.svg" alt="">
+    {% endif %}
+    <div class="card">
+      <div class="card__description">
+        {{ content }}
+      </div>
+      <div class="card__image{% if page.layout == 'teaching' %} inverse{% endif %}">
+        {% if page.layout == 'home' %}
+          {% assign art = site.data.home.portrait %}
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="{{ art.night | escape }}" data-hover="{{ art.night_hover | default: art.hover | escape }}">
+            <img id="beast" src="{{ art.day | escape }}" data-hover="{{ art.hover | escape }}"
+                 alt="" title="{{ art.credit | escape }}" height="320">
+          </picture>
+        {% else %}
+          <img src="{{ page.image | escape }}" alt="">
+          {{ page.caption | escape }}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</main>

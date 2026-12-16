@@ -1,0 +1,20 @@
+---
+layout: page
+---
+{{ content }}
+{% include quote.html url=page.quotation %}
+{% for group in page.groups %}
+  {% assign records = site.data.supervision | where: 'level', group[0] %}
+  {% if records.size > 0 %}
+    <details class="expandable">
+      <summary>{{ group[1] | escape }}</summary>
+      <div class="expandable__content">
+        <ul class="fa-ul ul__links">
+          {% for record in records %}
+            {% include student.html item=record %}
+          {% endfor %}
+        </ul>
+      </div>
+    </details>
+  {% endif %}
+{% endfor %}

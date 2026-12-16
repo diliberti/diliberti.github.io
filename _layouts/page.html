@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<main class="{% if page.wide %}lpage{% else %}page{% endif %}">
+  <div class="page__container">
+    <div class="page__title-container">
+      <h1>{% if page.back %}<a href="{{ page.back | escape }}">{% endif %}{{ page.title | escape }}{% if page.back %}</a>{% endif %}</h1>
+    </div>
+    {{ content }}
+  </div>
+</main>

@@ -1,0 +1,10 @@
+{% assign months = include.papers | group_by: "month" | sort: "name" | reverse %}
+{% assign number = include.papers.size %}
+<ul class="fa-ul ul__links papers">
+  {% for month in months %}
+    {% for paper in month.items %}
+      {% include paper.html work=paper index=number %}
+      {% assign number = number | minus: 1 %}
+    {% endfor %}
+  {% endfor %}
+</ul>

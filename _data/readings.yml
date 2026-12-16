@@ -1,0 +1,175 @@
+# Groups appear in content/readings.md. Both text and note support Markdown.
+
+introductions:
+  - text: '[Basic Category Theory](https://arxiv.org/abs/1612.09375).'
+    note: by *Leinster*. A very good introduction to the subject, especially for bachelor students.
+  - text: '[Category theory in context](http://www.math.jhu.edu/~eriehl/context.pdf).'
+    note: by *Riehl*. A bit more complete than the previous one, it also includes Kan extensions and monads.
+
+perspectives:
+  - text: Categorical Foundations.
+    note: edited by *Pedicchio and Tholen*. Categorical approaches to general topology, algebra and universal algebra. A concise introduction to Sheaf theory.
+  - text: Locally presentable and accessible categories.
+    note: by *Adamek and Rosický*. Chapters 1-4. In addition to the topics in the title, it is a very sound introduction also for orthogonality, injectivity and algebraic theories. If you are looking for the shortest path to learn the core of the **small object argument**, click <span class="underline">[here](http://www.math.muni.cz/~rosicky/papers/acc5.ps)</span>.
+
+formal:
+  - text: Handbook of categorical algebra I.
+    note: 'by *Borceux*. Chapters 7 and 8: Bicategories, Distributors and Internal categories.'
+  - text: Handbook of categorical algebra II.
+    note: 'by *Borceux*. Chapters 6 and 8: Enriched categories, Fibred categories.'
+  - text: '[Enrichment and its Limits](https://golem.ph.utexas.edu/category/2017/04/enrichment_and_its_limits.html).'
+    note: by *Myers*.
+  - text: '[Distributors at Work](https://www2.mathematik.tu-darmstadt.de/~streicher/FIBR/DiWo.pdf).'
+    note: by *Benabou*.
+  - text: Kan Extensions in Enriched Category Theory.
+    note: by *Dubuc*.
+  - text: '[2-categorical companion](https://arxiv.org/abs/math/0702535).'
+    note: by *Lack*.
+  - text: Elementary observations on 2-categorical limits.
+    note: by *Kelly*.
+
+yoneda:
+  - text: '[An Exegesis of Yoneda Structures](https://golem.ph.utexas.edu/category/2014/03/an_exegesis_of_yoneda_structur.html).'
+    note: by *Alexander Campbell*.
+
+history:
+  - text: '[The history of categorical logic 1963–1977](https://www.webdepot.umontreal.ca/Usagers/marquisj/MonDepotPublic/HistofCatLog.pdf).'
+    note: by *Marquis and Reyes*.
+
+algebra:
+  - text: '[The category theoretic understanding of Universal Algebra: Lawvere Theories and Monads](https://www.sciencedirect.com/science/article/pii/S1571066107000874).'
+    note: By *Hyland and Power*.
+  - text: 'Algebraic Theories: a categorical introduction to General Algebra.'
+    note: By *Vitale, Rosický and Adámek*.
+  - text: '[Enriched algebraic theories and monads for a system of arities](https://arxiv.org/abs/1511.02920).'
+    note: By *Lucyshyn-Wright*.
+  - text: Monads of sets
+    note: By *Manes* in Handbook of Algebra.
+
+computing:
+  - text: '[Category theory for computing science](http://www.math.mcgill.ca/triples/Barr-Wells-ctcs.pdf).'
+    note: By *Barr and Wells*.
+  - text: Introduction to higher-order Categorical Logic.
+    note: By *Lambek and Scott*.
+  - text: '[Categorical logic and type theory](https://people.mpi-sws.org/~dreyer/courses/catlogic/jacobs.pdf).'
+    note: By *Jacobs*.
+  - text: Algebra, categories and databases.
+    note: By *Plotkin* in Handbook of Algebra.
+  - text: Some aspects of categories in computer science.
+    note: By *Scott* in Handbook of Algebra.
+
+toposes:
+  - text: '[An informal introduction to topos theory](https://arxiv.org/abs/1012.5647).'
+    note: By *Leinster*.
+  - text: Sheaves in Geometry and Logic.
+    note: By *Moerdijk and MacLane*.
+  - text: Topos Theory.
+    note: By *Johnstone*.
+  - text: Sketches of an elephant.
+    note: By *Johnstone*.
+
+model_theory:
+  - text: 'Accessible categories: the foundations of categorical model theory.'
+    note: by *Paré and Makkai*.
+  - text: Locally presentable and accessible categories.
+    note: by *Adamek and Rosicky*. Chapters 3 and 5.
+
+selected:
+  - text: Concrete categories and infinitary languages.
+    note: by *Rosicky*.
+  - text: Concrete dualities.
+    note: by *Tholen and Porst*.
+  - text: Stone duality for first order logic.
+    note: by *Makkai*.
+  - text: First-Order Logical Duality.
+    note: by *Awodey and Forssell*.
+  - text: A Note on Russell's Paradox in locally cartesian closed categories.
+    note: by *Pitts and Taylor*.
+  - text: Metric spaces, generalized logic, closed categories.
+    note: by *Lawvere*. Read it twice, I am still learning from this article. Don't underestimate the importance of Sec. 3.
+  - text: Diagonal Arguments and Cartesian Closed Categories.
+    note: by *Lawvere*.
+  - text: Class forcing and topos theory.
+    note: by *Roberts*.
+  - text: Comparing material and structural set theories.
+    note: by *Shulman*.
+
+logic_history:
+  - text: '[Handbook of the History of Logic](https://www.elsevier.com/books/book-series/handbook-of-the-history-of-logic).'
+    note: 'Vol. 3-11. The Rise of Modern Logic: from Leibniz to Frege. British Logic in the Nineteenth Century. Logic from Russell to Church. Sets and Extensions in the Twentieth Century. Logic and the Modalities in the Twentieth Century. The Many Valued and Nonmonotonic Turn in Logic. Inductive Logic. Logic: A History of its Central Concepts.'
+
+open_logic:
+  - text: '[Open Logic Project](https://openlogicproject.org).'
+    note: Open book. A collection of teaching materials on mathematical logic aimed at a non-mathematical audience, intended for use in advanced logic courses as taught in many philosophy departments
+
+set_theory:
+  - text: 'Lectures in Logic and Set Theory. Volume 1: Mathematical Logic.'
+    note: by *Tourlakis*.
+  - text: 'Lectures in Logic and Set Theory. Volume 2: Set Theory.'
+    note: by *Tourlakis*.
+  - text: Appunti sul calcolo dei predicati.
+    note: by *Berarducci*. Italian. This is the shrinked italian analog of the first part of Vol. 1 by Tourlakis.
+  - text: Calcolabilità e Teoremi di Gödel.
+    note: by *Berarducci*. Italian. This is the shrinked italian analog of the second part of Vol. 1 by Tourlakis.
+  - text: Institution-Independent Model Theory.
+    note: by *Diaconescu*.
+  - text: Proving classical theorems of social choice theory in modal logic.
+    note: by *Ciná and Endriss.*
+
+proof_theory:
+  - text: Proof Theory Foundations. Lecture [1](https://www.youtube.com/watch?v=YRu7Xi-mNK8),[2](https://www.youtube.com/watch?v=JzIAEv8fN88),[3](https://www.youtube.com/watch?v=nw0JAF79gYI),[4](https://www.youtube.com/watch?v=_XtflAEN6aA).
+    note: by *Frank Pfenning* at Oregon Programming Languages Summer School 2012, University of Oregon.
+  - text: Logical Frameworks - A brief introduction.
+    note: by *Frank Pfenning*.
+
+type_theory:
+  - text: Intuitionistic type theory.
+    note: by *Martin-Löf*.
+  - text: Semantics for type theory.
+    note: by *Streicher*.
+
+philosophy:
+  - text: Word and object.
+    note: by *Quine*.
+  - text: Naming and Necessity.
+    note: by *Kripke*.
+  - text: '[Bibliography on Philosophy of Language](http://www.ucl.ac.uk/philosophy/LPSG/Language.htm).'
+    note: by *The London Philosophy study guide*.
+  - text: '[Bibliography on Logic and Metaphysics](http://www.ucl.ac.uk/philosophy/LPSG/L&M.htm).'
+    note: by *The London Philosophy study guide*.
+
+stories:
+  - text: Indiscrete Thoughts.
+    note: by *Rota*.
+  - text: A Mathematical Autobiography.
+    note: by *Mac Lane*.
+  - text: A Mathematician's Apology.
+    note: by *Hardy*.
+  - text: Adventures of a Mathematician.
+    note: by *Ulam*.
+  - text: The Apprenticeship of a Mathematician.
+    note: by *Weil*.
+  - text: '[Samuel Eilenberg](http://www.ams.org/notices/199810/mem-eilenberg.pdf).'
+    note: by *Bass, Cartan, Freyd, Heller, and Mac Lane* in Notices of the AMS (1998).
+  - text: '[An Interview with F. William Lawvere](http://www.mat.uc.pt/~picado/lawvere/interview.pdf).'
+    note: Bulletin of the International Center for Mathematics of Coimbra.
+  - text: '[Peter Freyd](https://www.sciencedirect.com/science/article/pii/S0022404996001582).'
+    note: Editorial by *Johnstone* in Journal of Pure and Applied Algebra 116 (1997).
+  - text: '[Jiří Rosický sexagenarian](https://dml.cz/bitstream/handle/10338.dmlcz/133961/MathBohem_132-2007-4_7.pdf).'
+    note: by *Adámek and Paseka* in Mathematica Bohemica, Vol. 132 (2007).
+  - text: '[Politics, Logic and Love](https://dml.cz/bitstream/handle/10338.dmlcz/133961/MathBohem_132-2007-4_7.pdf).'
+    note: by *Anita Burdman Feferman*.
+
+mathematics:
+  - text: '[The "What is...?" column of the AMS.](http://arminstraub.com/math/what-is-column)'
+    note: by the *AMS news*, gently indexed by Armin Straub.
+  - text: Ten lessons I wish I had been taught.
+    note: by *Rota*.
+  - text: '[Books about history of recent mathematics.](https://mathoverflow.net/questions/23643/books-about-history-of-recent-mathematics)'
+    note: by the *MathOverflow* community.
+  - text: '[How can a mathematician handle the pressure to discover something new?](https://mathoverflow.net/questions/294919/how-can-a-mathematician-handle-the-pressure-to-discover-something-new/294923#294923)'
+    note: by the *MathOverflow* community.
+  - text: '[When is one ''ready'' to make original contributions to mathematics?](https://mathoverflow.net/questions/335347/when-is-one-ready-to-make-original-contributions-to-mathematics)'
+    note: by the *MathOverflow* community.
+  - text: '[How to read a Math book.](https://brownmath.com/stfa/read.htm)'
+    note: by *Stan Brown*.

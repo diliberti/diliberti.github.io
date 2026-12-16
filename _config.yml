@@ -1,0 +1,12 @@
+title: Ivan Di Liberti
+url: https://diliberti.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  parse_span_html: true
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+relative_links:
+  enabled: false
+exclude: [MAINTENANCE.md, MIGRATION.md, README.md, Gemfile, Gemfile.lock, vendor, node_modules]

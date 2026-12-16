@@ -1,0 +1,10 @@
+{% assign s = include.item %}
+<li><p>
+  <span class="fa-li">{% include icon.html name="worm" %}</span>
+  <u>{% include link.html url=s.homepage text=s.student %}</u>,
+  {% if s.project %}{{ s.project | escape }}. Thesis: {% endif %}
+  {% if s.role %}{{ s.role | escape }} {% endif %}<i>{% include link.html url=s.url text=s.title %}</i>.
+  {{ s.degree | escape }}. {{ s.institution | escape }}.
+  {% if s.joint_with %}Joint with {{ s.joint_with | escape }}.{% endif %}
+  <span class="aside">{% if s.completed %}{{ s.completed | escape }}.{% else %}<span class="ongoing">Ongoing</span>.{% endif %}</span>
+</p></li>

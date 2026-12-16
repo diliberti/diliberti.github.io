@@ -1,0 +1,25 @@
+---
+layout: card
+---
+{% assign person = site.data.profile %}
+<h1 class="signature"><a href="About.html">{{ person.name | escape }}</a></h1>
+<div class="card__info">
+  <h2><a href="{{ person.staff | escape }}">{{ person.position | escape }}, </a><a href="{{ person.scholar | escape }}" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+      <a href="{{ person.cv | escape }}" aria-label="Curriculum vitae"><i class="ai ai-cv"></i></a></h2>
+  <p><a href="{{ person.university_url | escape }}">{{ person.university | escape }}</a></p>
+  <p><a href="{{ person.department_url | escape }}">{{ person.department | escape }}</a>,
+     <a href="{{ person.map | escape }}">{{ person.building | escape }}</a> {{ person.office | escape }}</p>
+  <p><a href="mailto:{{ person.email | escape }}">{{ person.email | escape }}</a></p>
+  <p class="card__icons">
+    {% for item in site.data.home.icons %}
+      <a href="{{ item.url | escape }}" aria-label="{{ item.label | escape }}">{% if item.image %}<img src="{{ item.image | escape }}" alt="" height="15" width="15">{% else %}{% include icon.html name=item.icon %}{% endif %}</a>
+    {% endfor %}
+  </p>
+  <nav aria-label="Main">
+    <ul>
+      {% for item in site.data.navigation %}
+        <li><a href="{{ item.url | escape }}">{{ item.label | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</div>

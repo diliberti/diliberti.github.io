@@ -1,0 +1,2 @@
+{% assign heading = page.sections[include.section] %}
+<h3 id="{{ include.section }}">{% include icon.html name=heading.icon %} {{ heading.title | escape }}</h3>

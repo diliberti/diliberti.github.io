@@ -1,0 +1,9 @@
+{% for asset in include.items %}
+  {% for field in asset %}
+    {% assign key = field[0] %}
+    {% assign kind = site.data.materials[key] %}
+    {% if kind %}
+      <a href="{{ field[1] | replace: ' ', '%20' | escape }}" title="{{ kind.label | escape }}" aria-label="{{ kind.label | escape }}{% if asset.label %} {{ asset.label | escape }}{% endif %}">{% include icon.html name=kind.icon %}{% if asset.label %} {{ asset.label | escape }}{% endif %}</a>
+    {% endif %}
+  {% endfor %}
+{% endfor %}

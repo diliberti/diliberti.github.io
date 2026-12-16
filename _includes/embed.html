@@ -1,0 +1,8 @@
+<div class="centred">
+  {% if site.offline %}
+    <a href="{{ page.embed.url | escape }}">Open embedded media online</a>
+  {% else %}
+    <iframe src="{{ page.embed.url | escape }}" width="{{ page.embed.width }}" height="{{ page.embed.height }}" title="{{ page.embed.title | escape }}" allowfullscreen></iframe>
+  {% endif %}
+  {% if page.embed.caption %}<p>{% include link.html url=page.embed.source text=page.embed.caption %}</p>{% endif %}
+</div>

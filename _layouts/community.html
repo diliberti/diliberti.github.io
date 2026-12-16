@@ -1,0 +1,11 @@
+---
+layout: page
+---
+{{ content }}
+{% for entry in site.data.community %}
+  <section class="community">
+    <h3>{% include link.html url=entry.url text=entry.name %}</h3>
+    {{ entry.description | escape }}
+    <span class="aside">{{ entry.start }} - {{ entry.end | default: 'ongoing' }}.</span>
+  </section>
+{% endfor %}

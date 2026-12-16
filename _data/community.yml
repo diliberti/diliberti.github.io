@@ -1,0 +1,25 @@
+# Leave end out for ongoing roles. The page follows the order below.
+
+- name: Logic at Gothenburg
+  url: https://logic-gu.se
+  start: 2023
+  description: >-
+    The logic group is part of the Department of Philosophy, Linguistics and Theory of Science at the University of Gothenburg. This is essentially where I live.
+
+- name: ItaCa
+  url: https://progetto-itaca.github.io
+  start: 2019
+  description: >-
+    ItaCa is the italian community of category theorists. I served in the Promoting Committee and currently serve in the Scientific Committee of the ItaCa Fest.
+
+- name: GothCats
+  url: https://gothcat.github.io
+  start: 2026
+  description: >-
+    A biweekly seminar on category theory and type theory based at the University of Gothenburg and Chalmers University of Technology. I am part of the permanent scientific commitee of the seminar.
+
+- name: The Scandinavian Logic Society
+  url: https://scandinavianlogic.org
+  start: 2024
+  description: >-
+    The Scandinavian Logic Society is a member of The Division of Logic, Methodology and Philosophy of Science of The International Union of History and Philosophy of Science. The Society wishes to construe the concept of logic as broadly as possible, including the fields computer science, philosophy, mathematics and linguistics. I am a member of the Society.

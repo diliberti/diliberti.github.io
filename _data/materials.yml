@@ -1,0 +1,7 @@
+exercises: {icon: dumbbell, label: Exercises}
+notes: {icon: note-sticky, label: Lecture notes}
+homework: {icon: person-skating, label: Homework}
+video: {icon: video, label: Video}
+book: {icon: book, label: Reading}
+link: {icon: link, label: Link}
+quote: {icon: quote-left, label: Quotation}

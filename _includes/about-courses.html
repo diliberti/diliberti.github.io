@@ -1,0 +1,7 @@
+<ul class="fa-ul ul__links">
+{% for c in site.data.courses %}
+  {% if c.about_url %}
+    <li><p><span class="fa-li">{% include icon.html name="wand-magic-sparkles" %}</span><a href="{{ c.about_url | escape }}">{{ c.title | escape }}</a></p></li>
+  {% endif %}
+{% endfor %}
+</ul>

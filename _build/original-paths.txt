@@ -1,0 +1,55 @@
+About.html
+Editor/Editor.html
+P.png
+P1.png
+P3.png
+P4.png
+P5.png
+P6.png
+Read/GU.pdf
+Read/Read.html
+Research/Fragments.html
+Research/Logics.html
+Research/Research.html
+Supervisor/Supervisor.html
+Teaching/Teaching Brno/Modules/2017/Modules2017.html
+Teaching/Teaching Brno/Topics/2018/Topics2018.html
+Teaching/Teaching Brno/Topics/2019/Topics2019.html
+Teaching/Teaching Brno/Topology/2019/Topology2019.html
+Teaching/Teaching Brno/Topology/2020/Topology2020.html
+Teaching/Teaching CAS/CT/2020/CT2020.html
+Teaching/Teaching Charles/SMC/2021/SMC21.html
+Teaching/Teaching Gothenburg/Advanced Set Theory/Permanent/ASTpermanent.html
+Teaching/Teaching Gothenburg/CT/2024/CT24.html
+Teaching/Teaching Gothenburg/CT/2025/CT25.html
+Teaching/Teaching Gothenburg/CT/permanent/CTpermanent.html
+Teaching/Teaching Gothenburg/FunSem/2024/FunSem24.html
+Teaching/Teaching Gothenburg/FunSem/2025/FunSem25.html
+Teaching/Teaching Gothenburg/FunSem/permanent/FunSemPermanent.html
+Teaching/Teaching Gothenburg/Model Theory/2024/MT24.html
+Teaching/Teaching Gothenburg/Model Theory/permanent/MTpermanent.html
+Teaching/Teaching Gothenburg/SemTT/2025/SemTT25.html
+Teaching/Teaching Gothenburg/SemTT/Permanent/SemTTpermanent.html
+Teaching/Teaching Gothenburg/Set Theory/Permanent/STpermanent.html
+Teaching/Teaching Gothenburg/Topos/2024/Topos24.html
+Teaching/Teaching Gothenburg/Topos/permanent/ToposPermanent.html
+Teaching/Teaching Stockholm/CatLog/2023/CatLog23.html
+Teaching/Teaching.html
+Teaching/Teachingpast.html
+assets/js/portrait.js
+cv.pdf
+flag3.png
+gifs/ezgif-3-efd1795c95.gif
+gifs/ezgif-4-1e83e6d399.gif
+gifs/ezgif-4-2a966d9e45.gif
+gifs/ezgif-4-d8d398cf64.gif
+gifs/ezgif-5-2503f4c89c.gif
+gifs/ezgif-5-29795c349c.gif
+gifs/ezgif-5-497bcd6fec.gif
+gifs/ezgif-5-b5b7653341.gif
+gifs/ezgif-5-f0107987d0.gif
+glyphs/gothenburg.svg
+glyphs/yoneda.svg
+index.html
+melon.png
+style.css

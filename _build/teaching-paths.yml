@@ -1,0 +1,527 @@
+# Existing public addresses, grouped by the single file that supplies them.
+# Only the pre-migration archive needs this map. New uploads work without an entry.
+
+courses/categorical-logic/materials/CLE1.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/CLE1.pdf
+
+courses/categorical-logic/materials/CLE2.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/CLE2.pdf
+
+courses/categorical-logic/materials/HL2.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL2.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL2.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL2.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL2.pdf
+
+courses/categorical-logic/materials/HL3.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL3.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL3.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL3.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL3.pdf
+
+courses/categorical-logic/materials/HL4.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL4.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL4.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL4.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL4.pdf
+
+courses/categorical-logic/materials/HL5.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL5.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL5.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL5.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL5.pdf
+
+courses/categorical-logic/materials/HL6.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL6.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL6.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL6.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL6.pdf
+
+courses/categorical-logic/materials/HL7.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL7.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL7.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL7.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL7.pdf
+
+courses/categorical-logic/materials/HL8.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/HL8.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/HL8.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/HL8.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL8.pdf
+
+courses/categorical-logic/materials/HL9.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/HL9.pdf
+
+courses/categorical-logic/materials/HL10.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/HL10.pdf
+
+courses/categorical-logic/materials/HL11.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/HL11.pdf
+
+courses/categorical-logic/materials/HL12.pdf:
+  - Teaching/Teaching Gothenburg/Topos/2024/HL12.pdf
+  - Teaching/Teaching Gothenburg/Topos/permanent/HL12.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL12.pdf
+
+courses/categorical-logic/materials/HL13.pdf:
+  - Teaching/Teaching Gothenburg/Topos/2024/HL13.pdf
+  - Teaching/Teaching Gothenburg/Topos/permanent/HL13.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL13.pdf
+
+courses/categorical-logic/materials/HL14.pdf:
+  - Teaching/Teaching Gothenburg/Topos/2024/HL14.pdf
+  - Teaching/Teaching Gothenburg/Topos/permanent/HL14.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL14.pdf
+
+courses/categorical-logic/materials/HL15.pdf:
+  - Teaching/Teaching Gothenburg/Topos/2024/HL15.pdf
+  - Teaching/Teaching Gothenburg/Topos/permanent/HL15.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/HL15.pdf
+
+courses/categorical-logic/materials/Ref1.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref1.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref1.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref1.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref1.pdf
+
+courses/categorical-logic/materials/Ref2.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref2.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref2.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref2.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref2.pdf
+
+courses/categorical-logic/materials/Ref3.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref3.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref3.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref3.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref3.pdf
+
+courses/categorical-logic/materials/Ref4.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref4.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref4.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref4.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref4.pdf
+
+courses/categorical-logic/materials/Ref5.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref5.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref5.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref5.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref5.pdf
+
+courses/categorical-logic/materials/Ref6.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref6.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref6.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref6.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref6.pdf
+
+courses/categorical-logic/materials/Ref7.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref7.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref7.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref7.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref7.pdf
+
+courses/categorical-logic/materials/Ref8.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/Ref8.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/Ref8.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/Ref8.pdf
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref8.pdf
+
+courses/categorical-logic/materials/Ref9.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref9.pdf
+
+courses/categorical-logic/materials/Ref10.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref10.pdf
+
+courses/categorical-logic/materials/Ref11.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref11.pdf
+
+courses/categorical-logic/materials/Ref12.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref12.pdf
+
+courses/categorical-logic/materials/Ref13.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref13.pdf
+
+courses/categorical-logic/materials/Ref14.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref14.pdf
+
+courses/categorical-logic/materials/Ref15.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref15.pdf
+
+courses/categorical-logic/materials/Ref16.pdf:
+  - Teaching/Teaching Stockholm/CatLog/2023/Ref16.pdf
+
+courses/category-theory/materials/2024/L2/H.pdf:
+  - Teaching/Teaching Gothenburg/CT/2024/L2/H.pdf
+
+courses/category-theory/materials/2024/L6/H.pdf:
+  - Teaching/Teaching Gothenburg/CT/2024/L6/H.pdf
+
+courses/category-theory/materials/2025/L2/H.pdf:
+  - Teaching/Teaching Gothenburg/CT/2025/L2/H.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L2/H.pdf
+
+courses/category-theory/materials/2025/L6/H.pdf:
+  - Teaching/Teaching Gothenburg/CT/2025/L6/H.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L6/H.pdf
+
+courses/category-theory/materials/Info.pdf:
+  - Teaching/Teaching CAS/CT/2020/Info.pdf
+  - Teaching/Teaching Charles/SMC/2021/Info.pdf
+
+courses/category-theory/materials/L1/E1.pdf:
+  - Teaching/Teaching CAS/CT/2020/L1/E1.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L1/E1.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L1/E1.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L1/E1.pdf
+
+courses/category-theory/materials/L1/L1.pdf:
+  - Teaching/Teaching CAS/CT/2020/L1/L1.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L1/L1.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L1/L1.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L1/L1.pdf
+
+courses/category-theory/materials/L2/E2.pdf:
+  - Teaching/Teaching CAS/CT/2020/L2/E2.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L2/E2.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L2/E2.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L2/E2.pdf
+
+courses/category-theory/materials/L2/L2.pdf:
+  - Teaching/Teaching CAS/CT/2020/L2/L2.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L2/L2.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L2/L2.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L2/L2.pdf
+
+courses/category-theory/materials/L3/E3.pdf:
+  - Teaching/Teaching CAS/CT/2020/L3/E3.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L3/E3.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L3/E3.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L3/E3.pdf
+
+courses/category-theory/materials/L3/L3.pdf:
+  - Teaching/Teaching CAS/CT/2020/L3/L3.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L3/L3.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L3/L3.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L3/L3.pdf
+
+courses/category-theory/materials/L4/CTposets.pdf:
+  - Teaching/Teaching CAS/CT/2020/L4/CTposets.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L4/CTposets.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L4/CTposets.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L4/CTposets.pdf
+
+courses/category-theory/materials/L5/E5.pdf:
+  - Teaching/Teaching CAS/CT/2020/L5/E5.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L5/E5.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L5/E5.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L5/E5.pdf
+
+courses/category-theory/materials/L5/L5.pdf:
+  - Teaching/Teaching CAS/CT/2020/L5/L5.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L5/L5.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L5/L5.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L5/L5.pdf
+
+courses/category-theory/materials/L6/E6.pdf:
+  - Teaching/Teaching CAS/CT/2020/L6/E6.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L6/E6.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L6/E6.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L6/E6.pdf
+
+courses/category-theory/materials/L6/L6.pdf:
+  - Teaching/Teaching CAS/CT/2020/L6/L6.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L6/L6.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L6/L6.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L6/L6.pdf
+
+courses/category-theory/materials/L7/E7.pdf:
+  - Teaching/Teaching CAS/CT/2020/L7/E7.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L7/E7.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L7/E7.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L7/E7.pdf
+
+courses/category-theory/materials/L7/L7.pdf:
+  - Teaching/Teaching CAS/CT/2020/L7/L7.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L7/L7.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L7/L7.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L7/L7.pdf
+
+courses/category-theory/materials/L8/E8.pdf:
+  - Teaching/Teaching CAS/CT/2020/L8/E8.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L8/E8.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L8/E8.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L8/E8.pdf
+
+courses/category-theory/materials/L9/E9.pdf:
+  - Teaching/Teaching CAS/CT/2020/L9/E9.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L9/E9.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L9/E9.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L9/E9.pdf
+
+courses/category-theory/materials/L9/L9.pdf:
+  - Teaching/Teaching CAS/CT/2020/L9/L9.pdf
+  - Teaching/Teaching Gothenburg/CT/2024/L9/L9.pdf
+  - Teaching/Teaching Gothenburg/CT/2025/L9/L9.pdf
+  - Teaching/Teaching Gothenburg/CT/permanent/L9/L9.pdf
+
+courses/functorial-semantics/materials/2024/CL1.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2024/CL1.pdf
+
+courses/functorial-semantics/materials/2025/CL1.pdf:
+  - Teaching/Teaching Gothenburg/FunSem/2025/CL1.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/CL1.pdf
+
+courses/model-theory/materials/Hodges, History.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Hodges, History.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Hodges, History.pdf
+
+courses/model-theory/materials/Lecture 1.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 1.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 1.pdf
+
+courses/model-theory/materials/Lecture 2.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 2.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 2.pdf
+
+courses/model-theory/materials/Lecture 3.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 3.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 3.pdf
+
+courses/model-theory/materials/Lecture 4.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 4.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 4.pdf
+
+courses/model-theory/materials/Lecture 5.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 5.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 5.pdf
+
+courses/model-theory/materials/Lecture 6.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 6.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 6.pdf
+
+courses/model-theory/materials/Lecture 7.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 7.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 7.pdf
+
+courses/model-theory/materials/Lecture 8.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 8.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 8.pdf
+
+courses/model-theory/materials/Lecture 9.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 9.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 9.pdf
+
+courses/model-theory/materials/Lecture 10.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Lecture 10.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Lecture 10.pdf
+
+courses/model-theory/materials/MBor.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/MBor.pdf
+
+courses/model-theory/materials/Marker, fields of model theory.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/Marker, fields of model theory.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Marker, fields of model theory.pdf
+
+courses/model-theory/materials/Projects/Zaninotto.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/Projects/Zaninotto.pdf
+
+courses/model-theory/materials/fac simile.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/fac simile.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/fac simile.pdf
+
+courses/model-theory/materials/notesGeschke.pdf:
+  - Teaching/Teaching Gothenburg/Model Theory/2024/notesGeschke.pdf
+  - Teaching/Teaching Gothenburg/Model Theory/permanent/notesGeschke.pdf
+
+courses/modules/materials/F1.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F1.pdf
+
+courses/modules/materials/F2.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F2.pdf
+
+courses/modules/materials/F3.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F3.pdf
+
+courses/modules/materials/F4.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F4.pdf
+
+courses/modules/materials/F5.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F5.pdf
+
+courses/modules/materials/F6.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F6.pdf
+
+courses/modules/materials/F7.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F7.pdf
+
+courses/modules/materials/F9.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F9.pdf
+
+courses/modules/materials/F11.pdf:
+  - Teaching/Teaching Brno/Modules/2017/F11.pdf
+
+courses/modules/materials/picture.jpg:
+  - Teaching/Teaching Brno/Modules/2017/Pic.jpg
+
+courses/semantics-dtt/materials/Seminar.pdf:
+  - Teaching/Teaching Gothenburg/SemTT/2025/Seminar.pdf
+  - Teaching/Teaching Gothenburg/SemTT/Permanent/Seminar.pdf
+
+courses/semantics-dtt/materials/semdtt.pdf:
+  - Teaching/Teaching Gothenburg/SemTT/2025/semdtt.pdf
+  - Teaching/Teaching Gothenburg/SemTT/Permanent/semdtt.pdf
+
+courses/sheaves/materials/E1.pdf:
+  - Teaching/Teaching Charles/SMC/2021/E1.pdf
+
+courses/sheaves/materials/E2.pdf:
+  - Teaching/Teaching Charles/SMC/2021/E2.pdf
+
+courses/sheaves/materials/L1.pdf:
+  - Teaching/Teaching Charles/SMC/2021/L1.pdf
+
+courses/sheaves/materials/L2.pdf:
+  - Teaching/Teaching Charles/SMC/2021/L2.pdf
+
+courses/sheaves/materials/L3.pdf:
+  - Teaching/Teaching Charles/SMC/2021/L3.pdf
+
+courses/sheaves/materials/Lecture10.txt:
+  - Teaching/Teaching Charles/SMC/2021/Lecture10.txt
+
+courses/sheaves/materials/lecture8.txt:
+  - Teaching/Teaching Charles/SMC/2021/lecture8.txt
+
+courses/sheaves/materials/lecture9.txt:
+  - Teaching/Teaching Charles/SMC/2021/lecture9.txt
+
+courses/sheaves/materials/lecture11.txt:
+  - Teaching/Teaching Charles/SMC/2021/lecture11.txt
+
+courses/topics/materials/Dominik.pdf:
+  - Teaching/Teaching Brno/Topics/2019/Dominik.pdf
+
+courses/topics/materials/FP1.pdf:
+  - Teaching/Teaching Brno/Topics/2018/FP1.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2024/FP1.pdf
+  - Teaching/Teaching Gothenburg/FunSem/2025/FP1.pdf
+  - Teaching/Teaching Gothenburg/FunSem/permanent/FP1.pdf
+
+courses/topics/materials/FP2.pdf:
+  - Teaching/Teaching Brno/Topics/2018/FP2.pdf
+
+courses/topics/materials/FS.pdf:
+  - Teaching/Teaching Brno/Topics/2018/FS.pdf
+
+courses/topics/materials/Giulio.pdf:
+  - Teaching/Teaching Brno/Topics/2019/Giulio.pdf
+
+courses/topics/materials/Jan.pdf:
+  - Teaching/Teaching Brno/Topics/2019/Jan.pdf
+
+courses/topics/materials/O.pdf:
+  - Teaching/Teaching Brno/Topics/2018/O.pdf
+
+courses/topics/materials/Prog.pdf:
+  - Teaching/Teaching Brno/Topics/2018/Prog.pdf
+
+courses/topics/materials/Set.pdf:
+  - Teaching/Teaching Brno/Topics/2018/Set.pdf
+
+courses/topics/materials/Topoi1.pdf:
+  - Teaching/Teaching Brno/Topics/2019/Topoi1.pdf
+
+courses/topics/materials/Topoi2.pdf:
+  - Teaching/Teaching Brno/Topics/2019/Topoi2.pdf
+
+courses/topics/materials/list.pdf:
+  - Teaching/Teaching Brno/Topics/2019/list.pdf
+
+courses/topics/materials/picture.jpg:
+  - Teaching/Teaching Brno/Topics/2018/Pic.jpg
+  - Teaching/Teaching Brno/Topics/2019/Pic.jpg
+
+courses/topology/materials/2019/T1.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T1.pdf
+
+courses/topology/materials/2019/T2.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T2.pdf
+
+courses/topology/materials/2019/T3.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T3.pdf
+
+courses/topology/materials/2019/T4.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T4.pdf
+
+courses/topology/materials/2019/T5.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T5.pdf
+
+courses/topology/materials/2019/T6.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T6.pdf
+
+courses/topology/materials/2019/T7.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T7.pdf
+
+courses/topology/materials/2019/T8.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T8.pdf
+
+courses/topology/materials/2019/T9.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T9.pdf
+
+courses/topology/materials/2019/T10.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T10.pdf
+
+courses/topology/materials/2019/T11.pdf:
+  - Teaching/Teaching Brno/Topology/2019/T11.pdf
+
+courses/topology/materials/2020/T1.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T1.pdf
+
+courses/topology/materials/2020/T2.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T2.pdf
+
+courses/topology/materials/2020/T3.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T3.pdf
+
+courses/topology/materials/2020/T4.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T4.pdf
+
+courses/topology/materials/2020/T5.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T5.pdf
+
+courses/topology/materials/2020/T6.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T6.pdf
+
+courses/topology/materials/2020/T7.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T7.pdf
+
+courses/topology/materials/2020/T8.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T8.pdf
+
+courses/topology/materials/2020/T9.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T9.pdf
+
+courses/topology/materials/2020/T10.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T10.pdf
+
+courses/topology/materials/2020/T11.pdf:
+  - Teaching/Teaching Brno/Topology/2020/T11.pdf
+
+courses/topology/materials/book.pdf:
+  - Teaching/Teaching Brno/Topology/2019/eng-book-nopfs.pdf
+  - Teaching/Teaching Brno/Topology/2020/book.pdf
+
+courses/topology/materials/picture.jpg:
+  - Teaching/Teaching Brno/Topology/2019/Pic.jpg
+
+courses/topology/materials/sepax.pdf:
+  - Teaching/Teaching Brno/Topology/2019/Topology, separation axiom.pdf
+  - Teaching/Teaching Brno/Topology/2020/sepax.pdf
+
+courses/topology/materials/wVK.pdf:
+  - Teaching/Teaching Brno/Topology/2019/wVK.pdf
+  - Teaching/Teaching Brno/Topology/2020/wVK.pdf
+
+courses/topos-theory/materials/E.pdf:
+  - Teaching/Teaching Gothenburg/Topos/2024/E.pdf
+  - Teaching/Teaching Gothenburg/Topos/permanent/E.pdf

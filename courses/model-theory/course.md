@@ -5,63 +5,14 @@ title: Model theory
 browser_title: MT
 permalink: /Teaching/Teaching Gothenburg/Model Theory/permanent/MTpermanent.html
 columns: {number: Lecture, title: Content, reference: Reference, materials: Additional Material}
-lectures:
-  - title: Historical introduction. Structure of the course. Examples of structures. Recap on first order languages and their (Tarskian) semantics.
-    reference: Chap. 1 and 2 of [M] or Chap 1 and 2 of [K].
-    materials:
-      - book: Marker, fields of model theory.pdf
-      - book: Hodges, History.pdf
-      - notes: Lecture 1.pdf
-  - title: Recap on Completeness and compactness. Lowenheim-Skolem theorems.
-    reference: Chap. 3 (recap) and 6 of [M].
-    materials:
-      - notes: Lecture 2.pdf
-  - title: Ultrafilters and ultraproducts.
-    reference: Chap. 5.5-6 of [M] or Chap. 4 of [P].
-    materials:
-      - notes: Lecture 3.pdf
-  - title: Quantifiers elimination (I). Relation to Model completeness. Characterization via primitive formulas. Introducing back and forth. Scott's theorem
-    reference: Approx half of Chap. 7 of [M].
-    material_note: Chap. 7 of [H].
-    materials:
-      - notes: Lecture 4.pdf
-  - title: Quantifiers elimination (II). Usingback and foth to eliminate quantifiers.
-    reference: Finishing Chap. 7 of [M].
-    material_note: Chap. 7 of [H].
-    materials:
-      - notes: Lecture 5.pdf
-  - title: Types and saturation (I). The notion of type and examples. The space of types and its properties.
-    reference: Chap. 5 of [P].
-    material_note: Chap. 5 of [K].
-    materials:
-      - notes: Lecture 6.pdf
-  - title: Types and saturation (II). Saturated models. Every model embeds in a saturated one. Homogeneity. Universality.
-    reference: Selected sections of Chap. 9 of [P].
-    material_note: Chap. 13 of [K].
-    materials:
-      - notes: Lecture 7.pdf
-  - title: 'A case study in algebra: Fields.'
-    reference: Selected sections of Chap. 6 of [P].
-    materials:
-      - notes: Lecture 8.pdf
-  - title: Prime models and categoricity (I). Prime models. Omitting types theorem. Definition of atomic model. Every atomic model is prime. Countable atomic models are isomorphic.
-    reference: Chap. 10 of [P].
-    materials:
-      - notes: Lecture 9.pdf
-  - title: Prime models and categoricity (II). A model is prime if and only if it is atomic and countable. A theory has an atomic model if and only if isolated types are dense. Categoricity and isolated types.
-    reference: Chap. 10 of [P].
-    materials:
-      - notes: Lecture 10.pdf
+lectures: shared
 bibliography:
   - url: MBor.pdf
     text: Notes on Model Theory [G] by *Bodirsky.*
   - text: Model Theory [M] by *Manzano.*
   - text: A course in Model Theory [P] by *Poizat.*
   - text: Model Theory for Beginners [K] by *Roman Kossak.*
-further_reading:
-  - text: A shorter model theory [H] by *Hodges.*
-  - text: Sets, Models and Proofs by *Moerdijk and van Oosten.*
-  - text: 'Beginning Mathematical Logic: A Study Guide by *Peter Smith.*'
+further_reading: shared
 projects:
   - text: Abstract elementary classes.
     note: Baldwin, *Categoricity.*

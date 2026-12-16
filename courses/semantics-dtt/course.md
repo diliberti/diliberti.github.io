@@ -4,8 +4,7 @@ course: semantics-dtt
 title: Denotational Semantics of Dependent Type Theory
 browser_title: SemTT
 permalink: /Teaching/Teaching Gothenburg/SemTT/Permanent/SemTTpermanent.html
-bibliography:
-  - text: '[Category Theory in Context](http://www.math.jhu.edu/~eriehl/context.pdf) by *Emily Riehl.*'
+bibliography: shared
 columns: {number: '', date: '', title: Title}
 lectures:
   - title: '[Introduction to Homotopy Type Theory](https://arxiv.org/abs/2212.11082), Chap 1.'

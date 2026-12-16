@@ -6,68 +6,13 @@ browser_title: CT
 permalink: /Teaching/Teaching Gothenburg/CT/permanent/CTpermanent.html
 columns: {number: '', title: Title, materials: Material, reference: Reference}
 number_suffix: .
-lectures:
-  - title: Categories, functors, natural transformations.
-    materials:
-      - exercises: L1/E1.pdf
-      - notes: L1/L1.pdf
-      - video: https://www.youtube.com/watch?v=Nmb8OsYCGFw&feature=youtu.be
-    reference: Lei, Chap. 1.
-  - title: Limits, colimits, monos and epis.
-    materials:
-      - homework: L2/H.pdf
-      - exercises: L2/E2.pdf
-      - notes: L2/L2.pdf
-      - video: https://youtu.be/pFPjjg4sV-Q
-    reference: Lei, Chap. 5.
-  - title: Adjunctions.
-    materials:
-      - exercises: L3/E3.pdf
-      - notes: L3/L3.pdf
-      - video: https://youtu.be/aeG1zGKGVq4
-    reference: Lei, Chap. 2.
-  - title: 'Prolegomena ad Yoneda: Posets.'
-    materials:
-      - video: https://youtu.be/PvRVGGASINU
-    sources:
-      - notes: L4/CTposets.pdf
-  - title: 'Yoneda: Presheaves, representability, embedding.'
-    materials:
-      - exercises: L5/E5.pdf
-      - notes: L5/L5.pdf
-      - video: https://youtu.be/6I5gmZhctSA
-    reference: Lei, Chap. 4.
-  - title: 'Interactions: Yoneda, adjunctions and limits.'
-    materials:
-      - homework: L6/H.pdf
-      - exercises: L6/E6.pdf
-      - notes: L6/L6.pdf
-      - video: https://youtu.be/ALOc9Jm_6fo
-    reference: Lei, Chap. 6.
-  - title: 'Prolegomena ad Monads and Kan: Posets.'
-    materials:
-      - exercises: L7/E7.pdf
-      - notes: L7/L7.pdf
-      - video: https://youtu.be/ORhBZB95i9o
-  - title: Monads.
-    materials:
-      - exercises: L8/E8.pdf
-      - video: https://youtu.be/f2-kAN03h7U
-    reference: Rie, Chap. 5.
-  - title: Kan Extensions (and adjoint functor theorem).
-    materials:
-      - exercises: L9/E9.pdf
-      - notes: L9/L9.pdf
-      - video: https://youtu.be/Ew-fxBrOrQo
-    reference: Rie, Chap. 6.
+lectures: shared
+additional_lectures:
   - title: Monoidal (closed) categories and enrichments.
     sources:
       - notes: https://emilyriehl.github.io/files/cathtpy.pdf
         label: Chap. 3.
-bibliography:
-  - text: '[Basic Category Theory](https://arxiv.org/abs/1612.09375) by *Tom Leinster.*'
-  - text: '[Category Theory in Context](http://www.math.jhu.edu/~eriehl/context.pdf) by *Emily Riehl.*'
-  - text: Further [readings](https://diliberti.github.io/Read/Read.html).
+bibliography: shared
 ---
 
 **Info.** 10(-11?) lectures of 90 minutes each.

@@ -1,6 +1,8 @@
 # Maintaining diliberti.github.io
 
-For a paper, edit `_data/papers.yml`. For a lecture, open the relevant file in `courses/`. Save and commit your changes to the branch used for publication. The next Jekyll build creates the pages, menus and numbering.
+For a paper, edit [_data/papers.yml](_data/papers.yml). For teaching, open [courses](courses/). You can use GitHub's pencil button or edit locally with your usual editor. Saving a commit on `master` starts [Website](https://github.com/diliberti/diliberti.github.io/actions/workflows/pages.yml). GitHub publishes only after the checks pass.
+
+**Where things live.** Keep personal details and lists in `_data/`, prose in `content/` and teaching in `courses/`. The appearance comes from `style.css` and the templates in `_layouts/` and `_includes/`. You can leave `_build/` and `.github/` alone during routine editing.
 
 This is a static site. Jekyll combines Markdown text, YAML records and Liquid templates at build time. Visitors receive ordinary HTML. No database or script is needed to load the articles.
 
@@ -21,8 +23,10 @@ These paths start at the repository root. After installation, you can use the pe
 | Supervision introduction, topics or degree headings | `content/supervision.md` |
 | Editorial and community roles | `_data/community.yml` |
 | Course catalogue and links on About | `_data/courses.yml` |
-| Syllabus, lecture table, homework, notes, bibliography or exams | `courses/<subject>/course.md` for the permanent page or `courses/<subject>/<year>.md` for an edition |
-| Teaching links, archive extras and card images | The short settings in `Teaching/Teaching.html` and `Teaching/Teachingpast.html` |
+| Permanent course description or a dated edition | `courses/<subject>/course.md` or `courses/<subject>/<year>.md` |
+| Lecture list or reading list | The corresponding course file. A value of `shared` points to `shared.yml` in the same folder |
+| Lecture notes, exercises, homework and exams | `courses/<subject>/materials/` |
+| Teaching links, archive extras and card images | [courses/teaching.md](courses/teaching.md) and [courses/archive.md](courses/archive.md) |
 | Suggested readings and annotations | `_data/readings.yml` |
 | Reading essay, headings and ordering of groups | `content/readings.md` |
 | Fonts, colours, spacing and tables | `style.css` |
@@ -78,50 +82,55 @@ For the final publication, set `status: published`, the desired month and the jo
 
 ## Teaching
 
-### Change a handout or add a lecture
+### Open one subject
 
-For Category Theory the permanent file is `courses/category-theory/course.md`. Its `permalink` points to `/Teaching/Teaching Gothenburg/CT/permanent/CTpermanent.html`. A relative path such as `L1/L1.pdf` therefore resolves to `Teaching/Teaching Gothenburg/CT/permanent/L1/L1.pdf` in the repository.
+For example, [courses/category-theory](courses/category-theory/) contains the current page, the archived years, a list of shared lectures and references, and the actual files.
 
-To replace a handout at the same address, replace just the PDF. For an additional lecture, put the new handouts beside the existing materials and append a row under `lectures` in the course file.
+| File | What an edit affects |
+| --- | --- |
+| [course.md](courses/category-theory/course.md) | The permanent page |
+| [2025.md](courses/category-theory/2025.md) | The 2025 edition only |
+| [shared.yml](courses/category-theory/shared.yml) | Every page in that subject that opts in to a particular list |
+| [materials](courses/category-theory/materials/) | Notes and handouts, including different versions of the same assignment |
+
+Start with the page you want to change. Its `permalink` is the public address. Keep that value unchanged on existing pages. The teaching menu and archive have their own small files in `courses/`. The catalogue and display order remain in [_data/courses.yml](_data/courses.yml).
+
+### Change a lecture
+
+If the page says `lectures: shared`, the list is in the subject's `shared.yml`. Correct a typo there once for every edition that uses it. `bibliography: shared` and `further_reading: shared` work the same way. Each list can be shared independently.
+
+For a new lecture in just one edition, append a row to its own `lectures` list. On a page with `lectures: shared`, append to `additional_lectures` instead. Add the field if it is absent. For example, after uploading the new PDF, this extends the shared list for one page only.
 
 ```yaml
-  - title: "Adjunctions"
+lectures: shared
+additional_lectures:
+  - title: "Adjunctions revisited"
     materials:
-      - notes: L12/L12.pdf
-      - exercises: L12/E12.pdf
-      - video: "https://example.org/lecture"
+      - notes: /courses/category-theory/materials/adjunctions-2027.pdf
     reference: "Chapter 4"
 ```
 
-Material keys are `notes`, `exercises`, `homework`, `video`, `book`, `link` and `quote`. Their icons and labels are in `_data/materials.yml`. Use one key per item. `sources` places links in the reference column. `supplements` places them after the title. Most courses number rows automatically. An explicit `number` overrides just that row.
+To revise the sequence for a single edition, replace the line `lectures: shared` in that page with a copy of the complete `lectures` block from `shared.yml`. Fold in any additional lectures and remove the separate `additional_lectures` block. You now have an independent list. This is also how to freeze an edition before changing a shared list.
 
-The `columns` field controls column order and headings. For a seminar with dates and speakers see `courses/semantics-dtt/2025.md`. Older pages with individual lesson descriptions use `lessons`. For bibliographies, projects and further reading use `text`, optional `note` and optional `url` for the icon link. Both `text` and `note` accept Markdown.
+### Use a handout
 
-### Add an edition without changing past courses
+- **Reuse an existing PDF.** Copy its link address from the published course. A root-relative link beginning with `/Teaching/` works from any edition. Keep the capitalisation and spaces or their `%20` encoding.
+- **Add a new PDF.** Upload it once under `courses/<subject>/materials/`. Link to it using a leading slash as in the example above. Choose a new filename for a revised version, so that students using older editions retain their original file. A new file needs no change to the archive map.
+- **Correct an existing PDF everywhere.** Replace its source file at the same path. This updates every address that uses it. For a revision applying to one year, add a new file and edit only that year's list.
 
-1. Copy the permanent course file to a new name, for example `courses/category-theory/2027.md`.
-2. Keep `course: category-theory`. Add `year: 2027` as a number and set a **unique** `permalink`. Update `title` and `browser_title` if desired.
-3. Put that edition's handouts in its chosen output directory, or update each link to point to a shared resource. Check every relative path after changing the output directory.
-4. Save the new file. The archive acquires a year link automatically. Continue to edit `course.md` for the permanent page. Dated editions keep their own text.
+Existing short links such as `L1/L1.pdf` resolve relative to the published course address. The publication step restores every original file path. As a result, replacing `courses/category-theory/materials/L1/L1.pdf` updates four addresses. Homework sheets that differ by year are kept in `materials/2024/` and `materials/2025/`.
 
-A possible first block for the new file follows. Keep the course's other settings, lists and prose.
+Shared handouts live with one subject. For example, the common `HL` lectures and `Ref` readings for Categorical Logic, Functorial Semantics and Topos Theory live under [categorical-logic/materials](courses/categorical-logic/materials/). To locate a particular historical file, search [_build/teaching-paths.yml](_build/teaching-paths.yml) for its published path. The source is the line above its group. The map is only for existing addresses.
 
-```yaml
----
-layout: course
-course: category-theory
-year: 2027
-title: Category Theory 2027
-browser_title: CT27
-permalink: /Teaching/Teaching Gothenburg/CT/2027/CT27.html
----
-```
+Material keys are `notes`, `exercises`, `homework`, `video`, `book`, `link` and `quote`. Use one key per item. `sources` places links in the reference column. `supplements` places them after the title. Most courses number rows automatically. Set `number` to override a single row. See [_data/materials.yml](_data/materials.yml) for the icons.
 
-### Add a subject
+### Add a year
 
-Add an `id` and `title` to `_data/courses.yml`, then copy a similar course into `courses/<id>/course.md`. Use the same `course` id, a fresh permalink under `/Teaching/` and no `year`. There can be one permanent page per subject and one edition per year.
+1. Copy a page in the same subject to `2027.md`, for example.
+2. Keep the subject id, set `year: 2027` as a number and update the title and dates. Give it a new `permalink` under `/Teaching/`. To keep existing relative handout links working, change just the last filename in the permalink. If you choose a new directory, update relative links to point to their original locations.
+3. Review any shared lists and year-specific handouts, then commit. The archive acquires a link automatically.
 
-The permanent menu follows catalogue order. Use `teaching_title` for a shorter menu label, `about_url` to list the course on About, and `archive_order` for an explicit position in the archive. A subject with only dated editions appears in the archive.
+For a new subject add an id and title to `_data/courses.yml`. Create `courses/<id>/course.md` with the matching `course` id, a fresh permalink and no year. Each subject can have one permanent page and one page per year. Use `teaching_title` for a shorter menu label, `about_url` to list the course on About, and `archive_order` for an explicit archive position.
 
 ## Supervision, community and readings
 
@@ -148,16 +157,21 @@ Update `cv.pdf` in place to keep its address. To change the portrait use `_data/
 
 Preserve the exact capitalisation of existing URLs, including `Permanent` and `permanent`. To reorganise a source file while keeping a public address, retain its `permalink`. Generated files in `_site/` are overwritten at each build.
 
-## Optional local checks
+## How publication works
 
-With Jekyll installed, run the following from the repository root. The Ruby check uses standard libraries and reads the built site.
+GitHub Pages uses **GitHub Actions** as its source. The [Website workflow](.github/workflows/pages.yml) runs a short preparation step, builds the site with Jekyll, checks the finished output and publishes it. A pull request runs the build and checks only. The published files are ordinary static HTML and real PDFs.
+
+The preparation step works in `_stage/`. It expands shared lists and restores old teaching addresses from the archive map. Jekyll writes `_site/`. The checks verify the teaching files against their sources, check original addresses and internal links, and validate the paper and course records. A failed check blocks publication. To see the message, open the failed step in [Actions](https://github.com/diliberti/diliberti.github.io/actions/workflows/pages.yml).
+
+### Optional local preview
+
+With Ruby and Jekyll installed, run the following in a full checkout. Repeat after changing a source file. Both generated folders are ignored by Git.
 
 ```sh
-jekyll build --safe
-ruby _checks/check.rb _site
-jekyll serve --safe
+ruby _build/prepare.rb
+jekyll build --safe --source _stage --destination _site
+ruby _build/check.rb
+jekyll serve --safe --source _stage --destination _site
 ```
 
-Open the address printed by Jekyll. Stop the local server with Ctrl+C. In the small checkout made by `prepare.sh`, add `--sparse` to the Ruby command to check skipped PDFs against Git. Use `git sparse-checkout disable` to download all the assets when you need them.
-
-The check looks for repeated page paths, invalid status or programme names, broken supervision references, duplicate course editions, unknown material types, missing pages, relative files and in-page anchors. It does not contact external websites or inspect the contents of PDFs.
+Open the address printed by Jekyll. Stop with Ctrl+C. For ordinary changes, editing through GitHub is sufficient.

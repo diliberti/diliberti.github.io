@@ -1,0 +1,56 @@
+# Order in the Teaching menu. Add about_url for a link on About.
+# The archive uses archive_order and lists editions by descending year.
+
+- id: set-theory
+  title: Set Theory
+  about_url: https://en.wikipedia.org/wiki/Set_theory
+
+- id: advanced-set-theory
+  title: Advanced Set Theory
+
+- id: model-theory
+  title: Model Theory
+  archive_order: 2
+  about_url: https://en.wikipedia.org/wiki/Model_theory
+
+- id: category-theory
+  title: Category Theory
+  archive_order: 5
+  about_url: https://en.wikipedia.org/wiki/Category_theory
+
+- id: functorial-semantics
+  title: Functorial Semantics
+  archive_order: 3
+  about_url: https://en.wikipedia.org/wiki/Categorical_logic
+
+- id: topos-theory
+  title: Introduction to Topos Theory
+  teaching_title: Topos Theory
+  archive_order: 4
+  about_url: https://en.wikipedia.org/wiki/History_of_topos_theory
+
+- id: semantics-dtt
+  title: Semantics of Dependent Type Theory
+  teaching_title: Semantics of DTT
+  archive_order: 1
+  about_url: https://en.wikipedia.org/wiki/Dependent_type
+
+- id: categorical-logic
+  title: Categorical Logic
+  archive_order: 6
+
+- id: sheaves
+  title: Sheaves, Manifolds, Cohomology
+  archive_order: 7
+
+- id: topology
+  title: Topology
+  archive_order: 8
+
+- id: topics
+  title: Topics in Category Theory
+  archive_order: 9
+
+- id: modules
+  title: Rings and Modules
+  archive_order: 10

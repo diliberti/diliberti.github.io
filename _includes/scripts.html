@@ -1,0 +1,26 @@
+{% if page.layout == 'home' %}
+<script src="{{ '/assets/js/portrait.js' | relative_url }}"></script>
+{% endif %}
+{% unless site.offline %}
+{% if page.analytics %}
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-111025443-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'UA-111025443-1');
+</script>
+{% endif %}
+{% if page.calendar and site.data.profile.calendar %}
+<script>
+  window.Koalendar = window.Koalendar || function() { (Koalendar.props = Koalendar.props || []).push(arguments); };
+</script>
+<script async src="https://koalendar.com/assets/widget.js"></script>
+<script>
+  Koalendar('widget', {
+    url: {{ site.data.profile.calendar | jsonify }}, text: '', shape: 'rounded-full',
+    backgroundColor: '#27548A', textColor: '#FFFFFF', position: 'bottom-right', icon: 'calendar'
+  });
+</script>
+{% endif %}
+{% endunless %}

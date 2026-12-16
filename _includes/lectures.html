@@ -1,0 +1,33 @@
+<div class="table-wrap" role="region" aria-label="Lectures" tabindex="0">
+  <table class="lectures{% if page.columns.date %} seminar{% endif %}">
+    <thead><tr>
+      {% for col in page.columns %}<th scope="col">{{ col[1] | escape }}</th>{% endfor %}
+    </tr></thead>
+    <tbody>
+      {% for lecture in page.lectures %}
+        {% assign n = forloop.index %}
+        <tr>
+          {% for col in page.columns %}
+            <td class="col-{{ col[0] }}">
+            {% case col[0] %}
+              {% when 'number' %}
+                {% if lecture.number %}{{ lecture.number | escape }}{% else %}{{ n }}{{ page.number_suffix }}{% endif %}
+              {% when 'title' %}
+                {{ lecture.title | markdownify | remove: '<p>' | remove: '</p>' }}
+                {% include material-links.html items=lecture.supplements %}
+              {% when 'materials' %}
+                {{ lecture.material_note | escape }}
+                {% include material-links.html items=lecture.materials %}
+              {% when 'reference' %}
+                {{ lecture.reference | escape }}
+                {% include material-links.html items=lecture.sources %}
+              {% else %}
+                {% assign key = col[0] %}{{ lecture[key] | escape }}
+            {% endcase %}
+            </td>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

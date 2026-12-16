@@ -1,0 +1,16 @@
+<ul class="fa-ul ul__links resources">
+{% for resource in include.items %}
+  {% assign symbol = resource.icon | default: include.icon %}
+  <li>
+    {% if symbol != 'none' %}
+      <span class="fa-li">
+        {% if resource.url %}<a href="{{ resource.url | replace: ' ', '%20' | escape }}" aria-label="Open {{ resource.text | markdownify | strip_html | strip | escape }}">{% endif %}
+        {% include icon.html name=symbol %}
+        {% if resource.url %}</a>{% endif %}
+      </span>
+    {% endif %}
+    {{ resource.text | markdownify }}
+    {% if resource.note %}{{ resource.note | markdownify }}{% endif %}
+  </li>
+{% endfor %}
+</ul>

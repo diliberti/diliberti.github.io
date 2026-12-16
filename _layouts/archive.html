@@ -1,0 +1,21 @@
+---
+layout: card
+---
+<h1>{{ page.title | escape }}</h1>
+<div class="card__info">
+  {% assign archive = site.pages | where: "layout", "course" | where_exp: "p", "p.year != nil" %}
+  {% assign catalogue = site.data.courses | sort: 'archive_order', 'last' %}
+  {% for c in catalogue %}
+    {% assign offerings = archive | where: "course", c.id | sort: 'year' | reverse %}
+    {% if offerings.size > 0 %}
+      <p>{{ c.title | escape }}
+        {% for edition in offerings %}<a href="{{ edition.permalink | remove_first: '/Teaching/' | replace: ' ', '%20' | escape }}" aria-label="{{ c.title | escape }} {{ edition.year }}">({{ edition.year | append: '' | slice: -2, 2 }})</a>{% endfor %}
+      </p>
+    {% endif %}
+  {% endfor %}
+  {% for item in page.other %}
+    <br>
+    <h2><strong>{{ item.heading | escape }}</strong></h2>
+    <p>{% include link.html url=item.url text=item.title %}</p>
+  {% endfor %}
+</div>

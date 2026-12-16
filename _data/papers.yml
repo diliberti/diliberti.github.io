@@ -1,0 +1,229 @@
+# One record per work. Quote arXiv identifiers and display months (YYYY-MM).
+# Update status, month, venue and venue_url to record publication.
+# Each programme can display a work as main or related. See MAINTENANCE.md.
+
+- title: "Logics vs Doctrines, a mirror symmetry"
+  arxiv: "2610.29771"
+  coauthors: [Umberto Tarantino, Lingyuan Ye]
+  month: "2026-10"
+  status: preprint
+  label: New
+  programmes: {fragments: main}
+
+- title: "Beth companions of finitary essentially algebraic theories"
+  arxiv: "2609.03601"
+  coauthors: [Luca Reggio]
+  month: "2026-09"
+  status: submitted
+  venue: Journal of the London Mathematical Society
+  submitted_in: October 2026
+
+- title: "Conceptual completeness for subgeometric logics"
+  arxiv: "2607.02250"
+  coauthors: [Umberto Tarantino, Lingyuan Ye]
+  month: "2026-07"
+  status: submitted
+  venue: American Mathematical Journal
+  submitted_in: July 2026
+  programmes: {fragments: main}
+
+- title: "Polarities, voltages, and capacitors: a categorical approach to hulls, envelopes, and completions"
+  arxiv: "2603.13569"
+  coauthors: [Martino Lupini]
+  month: "2026-03"
+  status: submitted
+  venue: Journal of Pure and Applied Algebra
+  submitted_in: Spring 2026
+
+- title: "Craig interpolation for subgeometric logics"
+  arxiv: "2601.11221"
+  coauthors: [Lingyuan Ye]
+  month: "2026-01"
+  status: submitted
+  venue: Journal of Symbolic Logic
+  submitted_in: January 2026
+  programmes: {fragments: main}
+
+- title: "Classifying ∞-topoi via weighted limits"
+  arxiv: "2512.15613"
+  coauthors: [Nicholas J. Meadows]
+  month: "2025-12"
+  status: submitted
+  venue: Journal of Pure and Applied Algebra
+  submitted_in: Spring 2026
+
+- title: "Logics and concepts in the 2-category of Topoi"
+  arxiv: "2504.16690"
+  coauthors: [Lingyuan Ye]
+  month: "2025-04"
+  status: submitted
+  venue: Annals of Pure and Applied Logic
+  submitted_in: Spring 2025
+  programmes: {fragments: main}
+
+- title: "Topoi with enough points"
+  arxiv: "2403.15338"
+  coauthors: [Morgan Rogers]
+  month: "2024-03"
+  status: revision
+
+- title: "Sketches and Classifying Logoi"
+  arxiv: "2403.09264"
+  coauthors: [Gabriele Lobbia]
+  month: "2024-03"
+  status: submitted
+  venue: Advances in Mathematics
+  submitted_in: Spring 2024
+
+- title: "Bi-accessible and bipresentable 2-categories"
+  arxiv: "2203.07046"
+  coauthors: [Axel Osmond]
+  month: "2024-10"
+  status: published
+  venue: Applied Categorical Structures
+  venue_url: https://link.springer.com/article/10.1007/s10485-024-09794-9
+  programmes: {logics: main, fragments: related}
+
+- title: "Adjoint functor theorems for lax-idempotent pseudomonads"
+  arxiv: "2306.10389"
+  coauthors: [Nathanael Arkor, Fosco Loregian]
+  month: "2024-05"
+  status: published
+  venue: Theory and Applications of Categories
+  venue_url: http://www.tac.mta.ca/tac/volumes/41/20/41-20abs.html
+
+- title: "Context, Judgement, Deduction"
+  arxiv: "2111.09438"
+  coauthors: [Greta Coraglia]
+  month: "2024-05"
+  status: accepted
+  venue: Proceedings of CatMi 2023
+  programmes: {logics: main}
+
+- title: "Coalgebras for Vietoris and monadicity"
+  arxiv: "2302.09529"
+  coauthors: [Marco Abbadini]
+  month: "2024-02"
+  status: published
+  venue: The Journal of Symbolic Logic
+  venue_url: https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/duality-for-coalgebras-for-vietoris-and-monadicity/B48D07AFC3D8F9853252C244A2851E30
+
+- title: "The geometry of coherent topoi and Ultrastructures"
+  arxiv: "2211.03104"
+  month: "2024-02"
+  status: conditional
+  venue: The Journal of Symbolic Logic
+  venue_url: https://www.cambridge.org/core/journals/journal-of-symbolic-logic
+
+- title: "Formal Model Theory & Higher Topology"
+  arxiv: "2010.00319"
+  month: "2023-11"
+  status: published
+  venue: Mathematical Logic Quarterly
+  venue_url: https://onlinelibrary.wiley.com/doi/10.1002/malq.202300006
+
+- title: "KZ-pseudomonads and Kan Injectivity"
+  arxiv: "2211.00380"
+  coauthors: [Gabriele Lobbia, Lurdes Sousa]
+  month: "2023-07"
+  status: published
+  venue: Theory and Applications of Categories
+  venue_url: http://www.tac.mta.ca/tac/volumes/40/16/40-16abs.html
+
+- title: "Accessibility and presentability in 2-categories"
+  arxiv: "1804.08710"
+  coauthors: [Fosco Loregian]
+  month: "2022-05"
+  status: published
+  venue: Journal of Pure and Applied Algebra
+  venue_url: https://doi.org/10.1016/j.jpaa.2022.107155
+
+- title: "Exponentiable Grothendieck categories in flat Algebraic Geometry"
+  arxiv: "2103.07876"
+  coauthors: [Julia Ramos González]
+  month: "2022-03"
+  status: published
+  venue: Journal of Algebra
+  venue_url: https://doi.org/10.1016/j.jalgebra.2022.03.040
+
+- title: "Enriched locally generated categories"
+  arxiv: "2009.10980"
+  coauthors: [Jiří Rosický]
+  month: "2022-03"
+  status: published
+  venue: Theory and Applications of Categories
+  venue_url: http://www.tac.mta.ca/tac/volumes/38/17/38-17abs.html
+
+- title: "General facts on the Scott Adjunction"
+  arxiv: "2009.14023"
+  month: "2021-09"
+  status: published
+  venue: Applied Categorical Structures
+  venue_url: https://doi.org/10.1007/s10485-021-09666-6
+
+- title: "Towards Higher Topology"
+  arxiv: "2009.14145"
+  month: "2021-05"
+  status: published
+  venue: Journal of Pure and Applied Algebra
+  venue_url: https://doi.org/10.1016/j.jpaa.2021.106838
+
+- title: "Functorial semantics for partial theories"
+  arxiv: "2011.06644"
+  coauthors: [Fosco Loregian, Chad Nester, Pawel Sobocinski]
+  month: "2020-10"
+  status: published
+  venue: ACM Principles of Programming Languages 2021 (POPL21)
+  venue_url: https://dl.acm.org/doi/10.1145/3434338
+
+- title: "Gabriel-Ulmer duality for topoi and its relation with site presentations"
+  arxiv: "1902.09391"
+  coauthors: [Julia Ramos González]
+  month: "2020-08"
+  status: published
+  venue: Applied Categorical Structures
+  venue_url: https://link.springer.com/article/10.1007%2Fs10485-020-09605-x
+
+- title: "Codensity: Isbell duality, pro-objects, compactness and accessibility"
+  arxiv: "1910.01014"
+  month: "2020-04"
+  status: published
+  venue: Journal of Pure and Applied Algebra
+  venue_url: https://doi.org/10.1016/j.jpaa.2020.106379
+
+- title: "Weak saturation and weak amalgamation property"
+  arxiv: "1708.02738"
+  month: "2019-07"
+  status: published
+  venue: The Journal of Symbolic Logic
+  venue_url: https://doi.org/10.1017/jsl.2019.45
+
+- title: "Homotopical Algebra is not concrete"
+  arxiv: "1704.00303"
+  coauthors: [Fosco Loregian]
+  month: "2018-02"
+  status: published
+  venue: Journal of Homotopy and Related Structures
+  venue_url: https://link.springer.com/article/10.1007/s40062-018-0197-3
+
+- title: "On the unicity of formal category theories"
+  arxiv: "1901.01594"
+  coauthors: [Fosco Loregian]
+  month: "2019-01"
+  status: note
+  note: Never finished. The community seem to have now digested the intended wisdom of the paper.
+
+- title: "The Scott adjunction"
+  arxiv: "2009.07320"
+  month: "2020-09"
+  status: thesis
+
+- title: "Isoregular Theories, Accessible 2-Categories, and Free Constructions"
+  arxiv: "2606.26717"
+  authors: [Nicola Gambino, Giacomo Tendas]
+  status: reference
+  programmes: {logics: related}
+
+- status: reference
+  supervision: osser-msc
+  programmes: {logics: related}

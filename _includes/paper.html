@@ -1,0 +1,31 @@
+{% assign work = include.work %}
+{% assign title = work.title %}
+{% assign target = work.url %}
+{% if work.arxiv %}{% assign target = work.arxiv | prepend: 'https://arxiv.org/abs/' %}{% endif %}
+{% if work.supervision %}
+  {% assign thesis = site.data.supervision | where: 'id', work.supervision | first %}
+  {% assign title = thesis.title %}
+  {% assign target = thesis.url %}
+{% endif %}
+<li>
+  <p>
+    <span class="fa-li">{% if work.status == 'thesis' %}{% include icon.html name="feather" %}{% else %}{{ include.index }}.{% endif %}</span>
+    {% include link.html url=target text=title %}.
+  </p>
+  <p>
+    {% if work.status == 'conditional' %}<i>Conditionally accepted by</i>{% endif %}
+    {% if work.status == 'accepted' %}<i>Accepted by</i>{% endif %}
+    {% if work.venue and work.status != 'submitted' %}{% include link.html url=work.venue_url text=work.venue %}.{% endif %}
+    {% if work.month %}<time datetime="{{ work.month | escape }}">{{ work.month | append: '-01' | date: '%b %Y' }}</time>.{% endif %}
+    {% if work.coauthors %}j/w <i>{{ work.coauthors | array_to_sentence_string | escape }}</i>.{% endif %}
+    {% if work.authors %}<i>{{ work.authors | array_to_sentence_string | escape }}</i>.{% endif %}
+    {% if work.supervision %}<i>{{ thesis.student | escape }}</i>.{% endif %}
+    {% case work.status %}
+      {% when 'revision' %}Under revision.
+      {% when 'thesis' %}Doctoral dissertation.
+      {% when 'submitted' %}Submitted{% if work.venue %} to <i>{{ work.venue | escape }}</i>{% endif %}{% if work.submitted_in %} in {{ work.submitted_in | escape }}{% endif %}.
+    {% endcase %}
+    {% if work.label %}{{ work.label | escape }}.{% endif %}
+    {% if work.note %}{{ work.note | escape }}{% endif %}
+  </p>
+</li>

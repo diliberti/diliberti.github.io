@@ -1,0 +1,23 @@
+---
+layout: page
+---
+{{ page.intro | markdownify }}
+{% assign main = site.data.papers | where_exp: "p", "p.programmes[page.programme] == 'main'" %}
+{% assign related = site.data.papers | where_exp: "p", "p.programmes[page.programme] == 'related'" %}
+{% if main.size > 0 %}
+  <h3>Preprints and Publications</h3>
+  {% include paper-list.html papers=main %}
+{% endif %}
+{% if related.size > 0 %}
+  <h3>Preprints and Publications broadly relevant to the programme</h3>
+  {% if page.related_intro %}{{ page.related_intro | markdownify }}{% endif %}
+  {% include paper-list.html papers=related %}
+{% endif %}
+{% if page.subproject %}
+  <h3><a href="{{ page.subproject.url | escape }}">{{ page.subproject.title | escape }}</a></h3>
+{% endif %}
+<details class="expandable">
+  <summary>More about this research programme</summary>
+  <div class="expandable__content">{{ content }}</div>
+</details>
+<div class="centred"><i>Still hunting the Snark</i>.</div>

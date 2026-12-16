@@ -1,0 +1,28 @@
+portrait:
+  day: P5.png
+  night: P6.png
+  hover: gifs/ezgif-4-2a966d9e45.gif
+  # Optional night_hover selects a separate animation in dark mode.
+  credit: art by Oswaldo Kato
+icons:
+  - image: flag3.png
+    label: Support Ukraine
+    url: https://www.youtube.com/watch?v=LIUoFuSuvTM
+  - image: melon.png
+    label: Gaza
+    url: https://en.wikipedia.org/wiki/Gaza_genocide
+  - icon: robot
+    label: Robot
+    url: https://www.youtube.com/watch?v=Do_55I-LzfE
+  - icon: fire
+    label: Bright Line Watch
+    url: http://brightlinewatch.org
+  - icon: scale-unbalanced
+    label: Wealth inequality
+    url: https://en.wikipedia.org/wiki/Wealth_inequality_in_the_United_States
+  - icon: leaf
+    label: Leaf
+    url: https://www.youtube.com/watch?v=fsah3Z2pC6Q
+  - icon: book
+    label: Book
+    url: https://link.springer.com/book/10.1007/1-4020-2278-6

@@ -1,0 +1,18 @@
+---
+layout: card
+---
+<div class="card__info inverse">
+  <h2><strong>{{ page.title | escape }}</strong></h2>
+  {% for link in page.links %}
+    <p>{% include link.html url=link.url text=link.label %}.</p>
+  {% endfor %}
+  <br>
+  <h2><strong>{% include link.html url=site.data.profile.programme_url text=site.data.profile.programme %} at GU</strong></h2>
+  {% assign courses = site.pages | where: "layout", "course" | where_exp: "p", "p.year == nil" %}
+  {% for c in site.data.courses %}
+    {% assign latest = courses | where: "course", c.id | first %}
+    {% if latest %}
+      <p><a href="{{ latest.permalink | remove_first: '/Teaching/' | replace: ' ', '%20' | escape }}">{{ c.teaching_title | default: c.title | escape }}</a></p>
+    {% endif %}
+  {% endfor %}
+</div>

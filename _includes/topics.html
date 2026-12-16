@@ -1,0 +1,5 @@
+<ul class="fa-ul ul__links">
+  {% for topic in page.topics %}
+    <li><p><span class="fa-li">{% include icon.html name="cookie-bite" %}</span>{{ topic | escape }}</p></li>
+  {% endfor %}
+</ul>

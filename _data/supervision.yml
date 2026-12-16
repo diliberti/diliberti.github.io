@@ -1,0 +1,124 @@
+# Omit completed for ongoing work. The Logics page refers to osser-msc.
+
+- student: Robin Jourde
+  level: phd
+  homepage: https://rjourde.pages.math.cnrs.fr
+  role: cosupervision of his PhD studies on
+  title: Mathematical fundations of Skeletal semantics
+  joint_with: Tom Hirschowitz
+  degree: PhD (CS)
+  institution: Savoie Mont Blanc University
+
+- student: Xiao Hu
+  level: phd
+  homepage: https://xiao-hu-math.github.io/index.html
+  role: side project for his PhD studies on
+  title: topos theoretic aspects of stability theory
+  degree: PhD (M)
+  institution: Sichuan University
+
+- student: Errol Yuksel
+  level: phd
+  url: https://su.diva-portal.org/smash/get/diva2:2055505/FULLTEXT02.pdf
+  project: side project for his PhD studies on topos theoretic Galois theory
+  title: Representations of Toposes
+  degree: PhD (M)
+  institution: Stockholm University
+  joint_with: Peter Lumsdaine
+  completed: Summer 2026
+
+- student: Donglai Xie
+  level: master
+  title: Categorical Models of Dependent Type Theory with Morphisms between Types
+  degree: Master in Logic
+  institution: Gothenburg University
+  completed: Fall 2026
+
+- student: Aditya Prakash
+  level: master
+  url: https://gupea.ub.gu.se/items/40d76650-5854-402c-96f3-a03949dfea3a
+  title: 'Terms are Conditions: Syntactic Portraits of Properties of Algebras'
+  degree: Master in Logic
+  institution: Gothenburg University
+  completed: Summer 2026
+
+- student: Yiannis Hadjicharalambous
+  level: master
+  title: Semirings for Database Provenance
+  degree: Master in Logic
+  institution: Gothenburg University
+  joint_with: Phokion Kolaitis
+  completed: Summer 2026
+
+- student: Alessio Zaninotto
+  level: master
+  url: https://gupea.ub.gu.se/handle/2077/89096
+  title: Boolean-valued models of Set Theory
+  degree: Master in Logic
+  institution: Gothenburg University
+  completed: Summer 2025
+
+- student: Jonathan Osser
+  level: master
+  id: osser-msc
+  url: https://scripties.uba.uva.nl/search?id=record_56899
+  title: A 2-Sketchy Approach to Type Theory
+  degree: MSc (Logic)
+  institution: Institute of Logic, Language and Computation, Amsterdam
+  completed: Summer 2025
+
+- student: Guido Boccali
+  level: master
+  url: https://unitesi.unito.it/handle/20.500.14240/166550
+  title: Classifying topoi, generic semantics, and Morita theory
+  degree: MA (Philosophy)
+  institution: University of Torino
+  completed: Spring 2025
+
+- student: Zike Liu
+  level: bachelor
+  title: TbD
+  degree: BA (Philosophy)
+  institution: Renmin University
+
+- student: Jonathan Osser
+  level: bachelor
+  url: https://kurser.math.su.se/pluginfile.php/16103/mod_folder/content/0/2023/2023_K7_report.pdf
+  title: Exploring the Mathematical Multiverse, a brief overview of Elementary Topoi and their Internal Language
+  degree: BSc (M)
+  institution: Stockholm University
+  joint_with: Anders Mortberg
+  completed: Spring 2023
+
+- student: Kento Okura
+  level: bachelor
+  title: Sheaf Semantics over the Étale Site
+  degree: BSc (M)
+  institution: UWien
+  completed: Fall 2022
+
+- student: Vít Jelínek
+  level: bachelor
+  homepage: https://profiles.sussex.ac.uk/p641752-vit-jelinek/grants
+  url: https://is.muni.cz/th/t7wl3/?lang=en
+  title: Categorical View of Monads in Computer Science
+  degree: BSc (CS)
+  institution: Masaryk University
+  completed: Summer 2022
+
+- student: Adam Donadille
+  level: other
+  role: ENS internship for six months on
+  title: topos theoretic approaches to forcing
+  degree: MSc (CS)
+  institution: ENS de Lyon
+  completed: Spring and Summer 2026
+
+- student: Lingyuan Ye
+  level: other
+  homepage: https://yelingyuan.fr
+  role: project for his Master studies on
+  title: Givant categoricity theorem
+  degree: MSc (M)
+  institution: Institute of Logic, Language and Computation, Amsterdam
+  completed: Summer 2023

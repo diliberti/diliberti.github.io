@@ -1,0 +1,11 @@
+<div class="table-wrap" role="region" aria-label="Meeting dates and rooms" tabindex="0">
+  <table class="meetings">
+    <thead><tr>
+      {% for cell in page.meetings.first %}<th scope="col">{% cycle 'Date', 'Room' %}</th>{% endfor %}
+    </tr></thead>
+    <tbody>
+      {% for row in page.meetings %}
+        <tr>{% for field in row %}<td>{{ field | escape }}</td>{% endfor %}</tr>{% endfor %}
+    </tbody>
+  </table>
+</div>

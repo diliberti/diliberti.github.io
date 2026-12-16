@@ -17,7 +17,7 @@ quotation: https://www.youtube.com/embed/di7dZwidXZU
 permalink: /Supervisor/Supervisor.html
 ---
 
-I supervise Master and PhD students in the macro-topics below. Click [here](https://diliberti.notion.site/Master-Projects-1194d461454f80599314c23a39cad8ae?source=copy_link) for a detailed list of possible master thesis projects. If you do not like any of the projects in the list or you have some topic to suggest, feel free to contact me with any idea of yours, we will evaluate it together.
+I supervise Master and PhD students in the macro-topics below. See [Master Projects](/Supervisor/Projects.html) for a detailed list of possible thesis topics. If you do not like any of the projects in the list or you have some topic to suggest, feel free to contact me with any idea of yours, we will evaluate it together.
 
 {% include topics.html %}
 

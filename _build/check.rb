@@ -33,6 +33,23 @@ urls = pages.map { |path, page| page['permalink'] || "/#{path}" }
 duplicates(urls).each { |url| errors << "Repeated page URL #{url}" }
 urls.each { |url| errors << "Missing page #{url}" unless File.file?(File.join(site, url)) }
 
+# Catch a typo that would otherwise hide a project from its subject.
+areas = pages.fetch('content/projects.md').fetch('areas')
+Dir['_projects/*.md'].each do |path|
+  project = read_yaml(path)
+  errors << "Unknown area in #{path}" unless areas.key?(project['area'])
+  errors << "Missing title in #{path}" if project['title'].to_s.empty?
+  errors << "Missing numeric order in #{path}" unless project['order'].is_a?(Integer)
+end
+pages.fetch('content/library.md').fetch('books').each do |subject, books|
+  books.each do |book|
+    errors << "Invalid library record in #{subject}" if book['title'].to_s.empty? || book['by'].to_s.empty?
+    unless book['copies'].is_a?(Integer) && book['copies'].positive?
+      errors << "Check copies for #{book['title']}"
+    end
+  end
+end
+
 levels = pages.fetch('content/supervision.md').fetch('groups').keys
 people = data['supervision']
 ids = people.map { |row| row['id'] }.compact

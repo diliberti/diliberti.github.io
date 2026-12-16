@@ -1,0 +1,25 @@
+---
+layout: page
+---
+<article class="projects">
+  {{ content }}
+  {% for area in page.areas %}
+    {% assign projects = site.projects | where: "area", area[0] | sort: "order" %}
+    {% if projects.size > 0 %}
+      <section>
+        <h2 id="{{ area[0] | slugify }}">{{ area[0] | escape }}</h2>
+        {{ area[1] | markdownify }}
+        {% for project in projects %}
+          <details class="expandable" id="{{ project.slug }}">
+            <summary>{{ project.title | escape }}</summary>
+            <div class="expandable__content">
+              {{ project.content | markdownify }}
+              <p class="permalink"><a href="#{{ project.slug }}" aria-label="Link to {{ project.title | escape }}">Link to this project</a></p>
+            </div>
+          </details>
+        {% endfor %}
+      </section>
+    {% endif %}
+  {% endfor %}
+</article>
+<script src="{{ '/assets/js/sections.js' | relative_url }}" defer></script>

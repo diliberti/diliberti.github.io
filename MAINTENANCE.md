@@ -19,7 +19,7 @@ These paths start at the repository root. After installation, you can use the pe
 | A paper, note, dissertation, submission, coauthor or programme list | `_data/papers.yml` |
 | Research introduction and section labels | `content/research/research.md` |
 | A programme description | `content/research/logics.md` or `content/research/fragments.md` |
-| A student, project, thesis or completion date | `_data/supervision.yml` |
+| A supervised student, thesis or completion date | `_data/supervision.yml` |
 | Supervision introduction, topics or degree headings | `content/supervision.md` |
 | Editorial and community roles | `_data/community.yml` |
 | Course catalogue and links on About | `_data/courses.yml` |
@@ -27,11 +27,14 @@ These paths start at the repository root. After installation, you can use the pe
 | Lecture list or reading list | The corresponding course file. A value of `shared` points to `shared.yml` in the same folder |
 | Lecture notes, exercises, homework and exams | `courses/<subject>/materials/` |
 | Teaching links, archive extras and card images | [courses/teaching.md](courses/teaching.md) and [courses/archive.md](courses/archive.md) |
+| Books at the Library, copy counts and forthcoming titles | [content/library.md](content/library.md) |
+| Proposed Master projects | One Markdown file per idea in [_projects](_projects/) |
+| Master Projects introduction, subject order and prerequisites | [content/projects.md](content/projects.md) |
 | Suggested readings and annotations | `_data/readings.yml` |
 | Reading essay, headings and ordering of groups | `content/readings.md` |
 | Fonts, colours, spacing and tables | `style.css` |
 
-The Teaching menu retains the original link to Suggested Readings on Notion. The local essay at `/Read/Read.html` is a separate document. Updating one does not update the other.
+The Teaching menu links to Suggested Readings and Books at the Library. Supervision links to Master Projects. Edit these pages here directly. The archived Tsinghua course still links to Notion.
 
 ## Editing conventions
 
@@ -134,9 +137,13 @@ For a new subject add an id and title to `_data/courses.yml`. Create `courses/<i
 
 ## Supervision, community and readings
 
-Add a project to `_data/supervision.yml` with `student`, `level`, `title`, `degree` and `institution`. The levels are `phd`, `master`, `bachelor` and `other`. Optional fields include `homepage` for the student's page, `url` for the thesis, `joint_with`, `role` and `project`. Add `completed: Summer 2027` when the project ends. The order within a level follows the file.
+Add a supervised student to `_data/supervision.yml` with `student`, `level`, `title`, `degree` and `institution`. The levels are `phd`, `master`, `bachelor` and `other`. Optional fields include `homepage` for the student's page, `url` for the thesis, `joint_with`, `role` and `project`. Add `completed: Summer 2027` when the project ends. The order within a level follows the file.
 
 In `_data/community.yml`, add `name`, `url`, `description` and `start`. Add `end` when the role ends. Check the wording of the description as well.
+
+For a **proposed Master project**, copy a file in `_projects/` and give it a short, unique lowercase filename with hyphens. The filename supplies its permanent link, so keep it when changing the title. Choose an `area` from `content/projects.md` and an `order` within the subject, then write the description and references in Markdown. Shared prerequisites belong to the subject in `content/projects.md`.
+
+For **Books at the Library**, edit just `content/library.md`. Copy a line under the relevant subject, change the title, author and number of copies, and add `forthcoming: true` only for a title that is coming soon. Remove that field when it arrives.
 
 For a new reading, locate its group in `_data/readings.yml` and append an entry. For example, within `introductions` use this pattern.
 
@@ -145,7 +152,7 @@ For a new reading, locate its group in `_data/readings.yml` and append an entry.
     note: "by *Author*. A short comment."
 ```
 
-To add a whole group, give it a key and copy a nearby `resources.html` include in `content/readings.md`, replacing the group name. The table of contents uses the `sections` block in that same file.
+To add a whole group, give it a key and copy a nearby `resources.html` include in `content/readings.md`, replacing the group name. The `sections` block sets titles and icons. Each nested topic starts with a `reading-topic.html` include and ends with `</details>`. To add a topic, copy a whole topic block and give it a unique `id`. When renaming one, change its title and keep its existing `id` so bookmarks still work.
 
 ## Shared presentation and assets
 

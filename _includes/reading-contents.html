@@ -1,6 +1,4 @@
-<ul class="fa-ul ul__links">
-  {% for entry in page.sections %}
-    {% assign section = entry[1] %}
-    <li><p><span class="fa-li">{% include icon.html name=section.icon %}</span><a href="#{{ entry[0] }}">{{ section.title | escape }}</a>.</p></li>
-  {% endfor %}
-</ul>
+<div class="reading-tools" id="contents">
+  <button type="button" hidden>Expand all sections</button>
+</div>
+<script src="{{ '/assets/js/sections.js' | relative_url }}" defer></script>

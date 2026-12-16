@@ -10,3 +10,6 @@ kramdown:
 relative_links:
   enabled: false
 exclude: [MAINTENANCE.md, MIGRATION.md, README.md, Gemfile, Gemfile.lock, vendor, node_modules]
+collections:
+  projects:
+    output: false

@@ -1,10 +1,9 @@
 // Four optional visitors. All sizes below are relative to the original drawings.
 (() => {
   const scale = 0.8;
-  const chance = 1 / 10;
-  const wait = { home: [12, 18], research: [15, 15], teaching: [16, 22], about: [12, 18] };
+  const chance = 1 / 5;
+  const wait = 5; // Seconds in view before any of the four entrances.
   const scene = document.currentScript.dataset.snark;
-  const [min, max] = wait[scene];
   const key = 'diliberti.snarks';
   const night = matchMedia('(prefers-color-scheme: dark)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -122,7 +121,7 @@
     const duration = art.duration(scene);
     const ready = art.ready[scene];
     const pose = { r: 0, d: 0, x: 120, y: 110 };
-    let delay = min + Math.random() * (max - min);
+    let delay = wait;
     let elapsed = 0, hold = 18, exit = 0;
     let near = false, returnDelay = 0, shown = false;
     let box, visible = false, stopped = false;

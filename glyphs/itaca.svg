@@ -2,14 +2,12 @@
      width="1007" height="813" viewBox="136 207 1007 813" role="img"
      aria-labelledby="itaca-compatto-titolo itaca-compatto-descrizione">
   <title id="itaca-compatto-titolo">ItaCa</title>
-  <desc id="itaca-compatto-descrizione">Una nave disegnata con il carattere よ. A sinistra dell’albero si legge Ita, sulla vela di color terracotta si legge Ca.</desc>
+  <desc id="itaca-compatto-descrizione">Una nave disegnata con il carattere よ. A sinistra dell’albero si legge Ita, nella vela sono ritagliate le lettere Ca.</desc>
   <!-- Progetto-ItaCa/Progetto-ItaCa.github.io, _archive/images/ItaCa-compatto.svg (705d23a). -->
   <style>
     #itaca-compatto-nave, #itaca-compatto-Ita, #itaca-compatto-vela { fill: #611d14; }
-    #itaca-compatto-Ca { fill: #DF8060; }
     @media (prefers-color-scheme: dark) {
       #itaca-compatto-nave, #itaca-compatto-Ita, #itaca-compatto-vela { fill: #d8bc75; }
-      #itaca-compatto-Ca { fill: #090807; }
     }
   </style>
   <defs>
@@ -35,6 +33,25 @@
       C 41,69 32,78 32,91
       C 32,101 38,107 47,107
       Q 56,107 62,97 Z"/>
+    <!-- Knock the letters out of the sail so its inner edges cast the same halo. -->
+    <mask id="itaca-compatto-cutout" maskUnits="userSpaceOnUse" x="136" y="207" width="1007" height="813" mask-type="luminance">
+      <rect x="136" y="207" width="1007" height="813" fill="white"/>
+      <g id="itaca-compatto-Ca" transform="translate(0 674)" fill="black">
+        <path id="itaca-compatto-C" d="
+          M 763,-167 L 764,-120 Q 764,-118 762,-118 L 759,-118
+          Q 757,-118 756,-121
+          C 743,-152 725,-170 703,-170
+          C 671,-170 652,-139 652,-93
+          C 652,-47 674,-16 705,-16
+          C 729,-16 747,-35 758,-63 Q 759,-65 761,-65
+          L 765,-64 Q 767,-64 766,-61 L 759,-25
+          C 747,-10 726,0 700,0
+          C 651,0 612,-38 612,-91
+          C 612,-144 652,-184 703,-184
+          C 725,-184 745,-178 763,-167 Z"/>
+        <use id="itaca-compatto-a-Ca" xlink:href="#itaca-compatto-a-minuscola" x="774" y="-130"/>
+      </g>
+    </mask>
   </defs>
   <g id="itaca-compatto-nave" fill="#271E13">
     <path id="itaca-compatto-yo" fill-rule="evenodd" d="
@@ -62,7 +79,7 @@
       C 417,777 449,798 449,836
       C 449,890 379,943 309,943
       C 254,943 220,920 220,880 Z"/>
-    <path id="itaca-compatto-vela" fill="#B84F2C" d="
+    <path id="itaca-compatto-vela" mask="url(#itaca-compatto-cutout)" fill="#B84F2C" d="
       M 557,428
       C 681,458 811,441 913,379
       Q 917,377 915,382
@@ -94,21 +111,6 @@
         V -110 H 243 Q 240,-110 240,-113 V -118 Q 240,-120 242,-121
         C 258,-130 273,-145 284,-161 Z"/>
       <use id="itaca-compatto-a-Ita" xlink:href="#itaca-compatto-a-minuscola" x="322" y="-130"/>
-    </g>
-    <g id="itaca-compatto-Ca" fill="#FCF5EA">
-      <path id="itaca-compatto-C" d="
-        M 763,-167 L 764,-120 Q 764,-118 762,-118 L 759,-118
-        Q 757,-118 756,-121
-        C 743,-152 725,-170 703,-170
-        C 671,-170 652,-139 652,-93
-        C 652,-47 674,-16 705,-16
-        C 729,-16 747,-35 758,-63 Q 759,-65 761,-65
-        L 765,-64 Q 767,-64 766,-61 L 759,-25
-        C 747,-10 726,0 700,0
-        C 651,0 612,-38 612,-91
-        C 612,-144 652,-184 703,-184
-        C 725,-184 745,-178 763,-167 Z"/>
-      <use id="itaca-compatto-a-Ca" xlink:href="#itaca-compatto-a-minuscola" x="774" y="-130"/>
     </g>
   </g>
 </svg>

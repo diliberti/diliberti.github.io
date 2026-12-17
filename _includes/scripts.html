@@ -1,6 +1,11 @@
 {% if page.layout == 'home' %}
 <script src="{{ '/assets/js/portrait.js' | relative_url }}"></script>
 {% endif %}
+{% assign snark = page.layout -%}
+{% if page.url == '/About.html' %}{% assign snark = 'about' %}{% endif -%}
+{% if snark == 'home' or snark == 'research' or snark == 'teaching' or snark == 'about' %}
+<script src="{{ '/assets/js/snarks.js' | relative_url }}" data-snark="{{ snark }}" defer></script>
+{% endif -%}
 {% unless site.offline %}
 {% if page.analytics %}
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-111025443-1"></script>

@@ -162,6 +162,8 @@ The `.home .signature > a` rule in `style.css` requests Snell Roundhand just for
 
 Update `cv.pdf` in place to keep its address. To change the portrait use `_data/home.yml`. Set `night_hover` under `portrait` if a separate dark animation becomes available. The homepage script in `assets/js/portrait.js` handles the hover effect. The shared calendar and existing analytics settings are in `_includes/scripts.html`. The switches `calendar: true` and `analytics: true` apply per page.
 
+The occasional Snarks on Home, Research, Teaching and About share the settings at the top of `assets/js/snarks.js`. Set `scale` for their size, `chance` for the probability per page and `wait` for the range of seconds in view. Each page gets one draw per tab visit, with at most one sighting across the four pages. A visit expires after 30 minutes of inactivity. The drawings in `assets/js/snark-art.js` load only after a successful draw. Teaching uses the existing GIF, so check the landing among the leaves if you replace that picture.
+
 Preserve the exact capitalisation of existing URLs, including `Permanent` and `permanent`. To reorganise a source file while keeping a public address, retain its `permalink`. Generated files in `_site/` are overwritten at each build.
 
 ## How publication works

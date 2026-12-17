@@ -197,6 +197,19 @@ main > .card__wrapper {
   width: 600px;
 }
 
+/* Optional artwork floats above the page. Links and headings stay clickable. */
+.snark-cameo {
+  position: absolute;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media print, (forced-colors: active) {
+  .snark-cameo { display: none; }
+}
+
 /* Homepage only. The wrapper isolates these glyphs behind its frame (z-index: -1). */
 .card__glyph {
   display: none;

@@ -20,6 +20,7 @@
   :root {
     color-scheme: dark;
     --glyph-strength: 0.30;
+    --itaca-glow: 0.225;
     --page-background: #090807;
     --card-background: #1C1815;
     --text-color: #EEE9DB;
@@ -639,3 +640,205 @@ ul.fa-ul { padding-left: 0; }
   .with-parent ~ p, .reading-topic > p, .projects p, .library p { line-height: 1.35; }
   .library li { grid-template-columns: minmax(0, 1fr) 4.8rem; gap: .5rem; padding: .4rem 0; }
 }
+
+/* The bookmark hangs from the frame of each internal page. */
+.bookmark {
+  --ribbon: #ae3c2b;
+  --drawing: #fff2da;
+  --edge: 28px;
+  --axis: 58px;
+  --above: 20px;
+  position: relative;
+  height: 0;
+  z-index: 6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bookmark { --ribbon: #d3b16c; --drawing: #261c12; }
+}
+
+.bookmark * { box-sizing: border-box; }
+.bookmark__ribbon {
+  position: absolute;
+  top: calc(-1 * var(--edge));
+  right: calc(var(--axis) - var(--edge) - 20px);
+  width: 40px;
+  height: 20px;
+}
+
+.bookmark__paper {
+  position: absolute;
+  inset: 0;
+  background: var(--ribbon);
+  overflow: clip;
+  border-radius: 0 0 20px 20px;
+  isolation: isolate;
+}
+
+.bookmark.open .bookmark__ribbon { height: var(--length); }
+.bookmark.open .bookmark__paper { box-shadow: 0 3px 4px #270b091f, 0 6px 15px #27190026; }
+
+/* Leave a little room for the pointer on either side while the menu unfolds. */
+.bookmark.open .bookmark__ribbon::before {
+  content: "";
+  position: absolute;
+  inset: 0 -6px auto;
+  height: var(--length);
+}
+
+/* Fade the narrow slice of text behind the open bookmark. */
+.page__container .bookmark:not(.pinned) .bookmark__ribbon::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  inset: 17px auto -14px -32px;
+  width: calc(var(--axis) + 49px);
+  background: linear-gradient(to right, transparent, var(--card-background) 35px);
+  mask-image: linear-gradient(transparent, black 17px, black calc(100% - 17px), transparent);
+  opacity: 0;
+}
+.page__container .bookmark.open:not(.pinned) .bookmark__ribbon::after { opacity: 1; }
+
+/* The visible half-circle has a larger, stationary tap target. */
+.bookmark button {
+  position: absolute;
+  top: calc(-1 * var(--above));
+  left: -4px;
+  width: 48px;
+  height: 48px;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+  outline: none;
+}
+.bookmark button span {
+  position: absolute;
+  top: var(--above);
+  left: 4px;
+  width: 40px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 3.7px;
+  padding-top: 6.32px;
+  color: var(--drawing);
+}
+.bookmark button:focus-visible span {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 3px;
+  border-radius: 0 0 20px 20px;
+}
+.bookmark button i {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.bookmark.open button span { transform: translateY(5px); }
+.bookmark.open i:first-child { transform: translate(1.7px, 1.3px); }
+.bookmark.open i:nth-child(2) { transform: translateY(-1.5px); }
+.bookmark.open i:last-child { transform: translate(-1.7px, 1.3px); }
+
+#bookmark-links {
+  position: absolute;
+  top: 28px;
+  width: 100%;
+  height: calc(var(--length) - 28px);
+  overflow: hidden auto;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+  padding-bottom: 7px;
+}
+#bookmark-links::-webkit-scrollbar { display: none; }
+#bookmark-links[inert] { visibility: hidden; }
+#bookmark-links a {
+  isolation: isolate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--row);
+  position: relative;
+  padding: 0;
+  color: var(--drawing);
+  outline: none;
+  touch-action: manipulation;
+}
+#bookmark-links a::before {
+  content: "";
+  position: absolute;
+  width: min(30px, calc(var(--row) - 3px));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--drawing);
+  opacity: 0;
+  transform: scale(.75);
+  z-index: -1;
+}
+#bookmark-links a[aria-current]::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--drawing);
+}
+#bookmark-links a[target="_blank"] { margin-top: 7px; }
+#bookmark-links a[target="_blank"]::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  width: 20px;
+  height: 1px;
+  background: var(--drawing);
+  opacity: .5;
+}
+#bookmark-links a:is(:hover, :focus-visible) { color: var(--ribbon); }
+#bookmark-links a:is(:hover, :focus-visible)::before { opacity: 1; transform: scale(1); }
+#bookmark-links a[aria-current]:is(:hover, :focus-visible)::after { opacity: 0; }
+
+#bookmark-links svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+#bookmark-links svg:is([data-icon="community"], [data-icon="research"]) { width: 22px; height: 22px; }
+#bookmark-links .solid { fill: currentColor; stroke-width: 1; }
+#bookmark-links .fine { stroke-width: 1.25; }
+
+@media (min-width: 1000px) {
+  .bookmark { position: sticky; top: 28px; }
+  .bookmark.pinned { --axis: -32px; }
+}
+@media (max-width: 700px) {
+  .bookmark { --edge: 8px; --axis: 50px; --above: 14px; }
+  .page__title-container { box-sizing: border-box; text-align: left; padding-right: 67px; }
+  .page__title-container h1 { min-width: 0; text-wrap: balance; }
+}
+@media (max-width: 665px) {
+  .page__title-container.with-parent { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .page__title-container a.parent-link { margin-left: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bookmark__ribbon { transition: height .25s cubic-bezier(.53,.04,.68,.45); }
+  .bookmark.open .bookmark__ribbon { transition: height .48s cubic-bezier(.22,.72,.26,1); }
+  .bookmark__paper { transition: box-shadow .25s; }
+  .bookmark__ribbon::after { transition: opacity .15s ease; }
+  .bookmark button :is(span, i) { transition: transform .28s ease; }
+  #bookmark-links[inert] { transition: visibility 0s .25s; }
+  #bookmark-links a, #bookmark-links a::before { transition: transform .15s, opacity .12s, color .12s; }
+  #bookmark-links .star { transform-origin: 5.2px 4.45px; transition: transform .45s; }
+  #bookmark-links a:is(:hover, :focus-visible) .star { transform: rotate(90deg); }
+}
+@media (forced-colors: active) {
+  .bookmark { --ribbon: ButtonText; --drawing: ButtonFace; --focus-color: Highlight; forced-color-adjust: none; }
+}
+@media print { .bookmark { display: none; } }

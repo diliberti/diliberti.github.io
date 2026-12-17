@@ -17,7 +17,8 @@ layout: card
   </p>
   <nav aria-label="Main">
     <ul>
-      {% for item in site.data.navigation %}
+      {% assign menu = site.data.navigation | where_exp: "item", "item.bookmark_only != true" %}
+      {% for item in menu %}
         <li><a href="{{ item.url | escape }}">{{ item.label | escape }}</a></li>
       {% endfor %}
     </ul>

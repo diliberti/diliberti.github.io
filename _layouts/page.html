@@ -3,6 +3,7 @@ layout: default
 ---
 <main class="{% if page.wide %}lpage{% else %}page{% endif %}">
   <div class="page__container">
+    {% include bookmark.html %}
     <div class="page__title-container{% if page.parent %} with-parent{% endif %}">
       <h1>{% if page.back %}<a href="{{ page.back | escape }}">{% endif %}{{ page.title | escape }}{% if page.back %}</a>{% endif %}</h1>{% if page.parent %}
       <a class="parent-link" href="{{ page.parent.url | relative_url | escape }}">Back to {{ page.parent.label | escape }}</a>{% endif %}

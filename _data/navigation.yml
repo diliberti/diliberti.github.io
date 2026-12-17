@@ -1,10 +1,23 @@
+- label: Home
+  url: index.html
+  icon: home
+  bookmark_only: true
 - label: Research
   url: Research/Research.html
+  icon: research
 - label: Teaching
   url: Teaching/Teaching.html
+  icon: teaching
 - label: Supervision
   url: Supervisor/Supervisor.html
+  icon: supervision
 - label: Editorial and Community
   url: Editor/Editor.html
+  icon: community
+- label: About
+  url: About.html
+  icon: about
+  bookmark_only: true
 - label: Logic in Gothenburg
   url: https://logic-gu.se/group/
+  icon: logic

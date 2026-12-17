@@ -13,7 +13,7 @@ These paths start at the repository root. After installation, you can use the pe
 | Change | Edit |
 | --- | --- |
 | Name, position, affiliation, email, office, CV link, calendar or shared research interests | `_data/profile.yml` |
-| Homepage links and their order | `_data/navigation.yml` |
+| Homepage and bookmark links, drawings and order | `_data/navigation.yml` |
 | Portrait, animation, credit and small homepage icons | `_data/home.yml` |
 | Biography, keywords and quotations | `content/about.md` |
 | A paper, note, dissertation, submission, coauthor or programme list | `_data/papers.yml` |
@@ -157,6 +157,8 @@ To add a whole group, give it a key and copy a nearby `resources.html` include i
 ## Shared presentation and assets
 
 The base document is `_layouts/default.html`. `_layouts/page.html` and `_layouts/card.html` provide the two main page styles. Shared parts, such as a paper, student or table row, live in `_includes/`. The research sentence with the two programme icons is in `_includes/research-interests.html`. The homepage, Teaching, archive and community entry files contain only settings between `---` lines.
+
+The bookmark on internal pages uses the same list as the homepage, in `_data/navigation.yml`. Set `bookmark_only: true` for a link that belongs only on the bookmark. The `label` is the accessible name and `icon` selects a drawing from `_includes/bookmark-icon.html`. The markup lives in `_includes/bookmark.html` and the interaction in `assets/js/bookmark.js`.
 
 The `.home .signature > a` rule in `style.css` requests Snell Roundhand just for the homepage name, as on the original site. A device without that font will use its own fallback.
 

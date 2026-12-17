@@ -5,6 +5,8 @@ layout: default
   <div class="card__wrapper">
     {% if page.layout == 'home' %}
       <img class="card__glyph card__glyph--gothenburg" src="glyphs/gothenburg.svg" alt="">
+    {% else %}
+      {% include bookmark.html %}
     {% endif %}
     <div class="card">
       <div class="card__description">
@@ -26,7 +28,7 @@ layout: default
     </div>
     {%- if page.layout == 'home' %}
       {% assign itaca = site.data.community | where: 'name', 'ItaCa' | first %}
-      <a class="card__glyph card__glyph--itaca" href="{{ itaca.url | escape }}">
+      <a class="card__glyph card__glyph--itaca" href="{{ itaca.url | escape }}" target="_blank" rel="noopener noreferrer">
         <img src="glyphs/itaca.svg" alt="ItaCa, the Italian community of category theorists" width="1007" height="813">
       </a>
     {% endif %}

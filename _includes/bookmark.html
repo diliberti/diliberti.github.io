@@ -1,0 +1,25 @@
+{% assign current = page.url | remove_first: '/' %}
+{% assign section = page.parent.url | default: page.url | remove_first: '/' | split: '/' | first %}
+<nav class="bookmark" aria-label="Main" hidden>
+  <div class="bookmark__ribbon">
+    <button type="button" aria-label="Site menu" aria-controls="bookmark-links" aria-expanded="false">
+      <span aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="bookmark__paper">
+      <div id="bookmark-links" inert>
+        {% for item in site.data.navigation %}
+          {% assign folder = item.url | split: '/' | first %}
+          {% if item.url contains '://' %}
+            <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.label | escape }} (opens in a new tab)">
+          {% else %}
+            <a href="{{ item.url | relative_url | escape }}" aria-label="{{ item.label | escape }}"
+               {% if item.url == current %}aria-current="page"{% elsif folder == section %}aria-current="location"{% endif %}>
+          {% endif %}
+              {% include bookmark-icon.html name=item.icon %}
+            </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</nav>
+<script defer src="{{ '/assets/js/bookmark.js' | relative_url }}"></script>

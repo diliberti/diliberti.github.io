@@ -854,11 +854,11 @@ a.snark-calendar {
 }
 @media (prefers-color-scheme: dark) {
   a.snark-calendar {
-    --edge: #d6b575;
-    --shadow: #6b4c29;
-    --page: #211b14;
-    --ink: #e7ce99;
-    --mark: #ffb079;
+    --edge: var(--text-color);
+    --shadow: var(--content-border);
+    --page: var(--card-background);
+    --ink: var(--text-color);
+    --mark: var(--text-color);
     --wire: var(--card-background);
     --fur: #293957;
     --rim: #516588;

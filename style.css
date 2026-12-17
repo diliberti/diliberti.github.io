@@ -686,15 +686,16 @@ ul.fa-ul { padding-left: 0; }
   height: var(--length);
 }
 
-/* Fade the narrow slice of text behind the open bookmark. */
+/* Fade the text equally on both sides of the open bookmark. */
 .page__container .bookmark .bookmark__ribbon::after {
+  --fade: 6px;
   content: "";
   pointer-events: none;
   position: absolute;
   z-index: -1;
-  inset: 17px auto -14px -32px;
-  width: calc(var(--axis) + 49px);
-  background: linear-gradient(to right, transparent, var(--card-background) 35px);
+  inset: 17px calc(-1 * var(--fade)) -14px;
+  background: linear-gradient(to right, transparent, var(--card-background) var(--fade),
+    var(--card-background) calc(100% - var(--fade)), transparent);
   mask-image: linear-gradient(transparent, black 17px, black calc(100% - 17px), transparent);
   opacity: 0;
 }

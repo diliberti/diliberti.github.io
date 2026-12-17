@@ -1,6 +1,8 @@
 /* Colour palettes for day and night */
 :root {
   color-scheme: light;
+  --glyph-strength: 0.50;
+  --itaca-glow: 0.50;
   --page-background: #C6533F;
   --card-background: #F7EEDB;
   --text-color: #3A231F;
@@ -18,6 +20,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
+    --glyph-strength: 0.30;
     --page-background: #090807;
     --card-background: #1C1815;
     --text-color: #EEE9DB;
@@ -217,14 +220,53 @@ main > .card__wrapper {
     top: -28px;
     right: -28px;
     width: 218.35px;
+    opacity: calc(.92 * var(--glyph-strength));
     --offset: 73.10%, -47.28%;
   }
 
-  .card__glyph--yoneda {
+  /* Keep the tucked-in part of the link behind the card's frame. */
+  .home .card__wrapper:has(> .card__glyph--itaca)::before {
+    pointer-events: auto;
+  }
+
+  a.card__glyph--itaca {
     bottom: -28px;
     left: -28px;
-    width: 219.62px;
-    --offset: -91.07%, 18.41%;
+    width: 232px;
+    --offset: -82%, 27%;
+    padding: 0;
+    pointer-events: auto;
+  }
+
+  .card__glyph--itaca img {
+    display: block;
+    width: 100%;
+    height: auto;
+    --rest: calc(.365 * var(--glyph-strength));
+    opacity: var(--rest);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .card__glyph--itaca img { --rest: calc(.245 * var(--glyph-strength)); }
+  }
+
+  .card__glyph--itaca:is(:hover, :focus-visible) img {
+    /* Blend towards the original glow. Image opacity also affects the shadow. */
+    --lit: calc(var(--rest) + (.62 - var(--rest)) * var(--itaca-glow));
+    --halo: calc(.65 * .62 * var(--itaca-glow) / var(--lit));
+    opacity: var(--lit);
+    filter: drop-shadow(0 0 8px rgb(255 215 145 / var(--halo)));
+  }
+
+  .card__glyph--itaca:focus-visible {
+    outline: 2px solid #fff1cb;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .card__glyph--itaca img {
+      transition: opacity .2s ease, filter .2s ease;
+    }
   }
 }
 

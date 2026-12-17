@@ -8,7 +8,7 @@ books:
     - {title: "Algebra, Chapter 0", by: Aluffi, copies: 1}
     - {title: "Algebra: Notes from the Underground", by: Aluffi, copies: 1}
     - {title: Topology, by: Munkres, copies: 2}
-    - {title: "Universal Algebra: Fundamentals and Selected Topics", by: Bergman, copies: 2, forthcoming: true}
+    - {title: "Universal Algebra: Fundamentals and Selected Topics", by: Bergman, copies: 2}
   Category Theory:
     - {title: Category Theory in Context, by: Riehl, copies: 5}
     - {title: Basic Category Theory, by: Leinster, copies: 5}
@@ -27,10 +27,10 @@ books:
   Set Theory:
     - {title: The Forcing Method in Set Theory, by: Viale, copies: 1}
     - {title: Set Theory, by: Kunen, copies: 1}
-    - {title: Introduction to Set Theory, by: Hrbacek and Jech, copies: 2, forthcoming: true}
-    - {title: Set Theory, by: Jech, copies: 1, forthcoming: true}
-    - {title: Intermediate Set Theory, by: Drake and Singh, copies: 1, forthcoming: true}
-    - {title: Foundations of Set Theory, by: "Fraenkel, Bar-Hillel and Levy", copies: 1, forthcoming: true}
+    - {title: Introduction to Set Theory, by: Hrbacek and Jech, copies: 2}
+    - {title: Set Theory, by: Jech, copies: 1}
+    - {title: Intermediate Set Theory, by: Drake and Singh, copies: 1}
+    - {title: Foundations of Set Theory, by: "Fraenkel, Bar-Hillel and Levy", copies: 1}
   Model Theory:
     - {title: A Course in Model Theory, by: Poizat, copies: 3}
     - {title: Model Theory, by: Manzano, copies: 3}

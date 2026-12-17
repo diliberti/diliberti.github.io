@@ -14,9 +14,6 @@ icons:
   - icon: robot
     label: Robot
     url: https://www.youtube.com/watch?v=Do_55I-LzfE
-  - icon: fire
-    label: Bright Line Watch
-    url: http://brightlinewatch.org
   - icon: scale-unbalanced
     label: Wealth inequality
     url: https://en.wikipedia.org/wiki/Wealth_inequality_in_the_United_States

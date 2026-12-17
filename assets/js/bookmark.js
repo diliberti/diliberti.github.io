@@ -4,35 +4,34 @@
   const nav = document.querySelector('.bookmark');
   const ribbon = nav.querySelector('.bookmark__ribbon');
   const button = nav.querySelector('button');
+  const handle = button.querySelector('span');
   const list = nav.querySelector('#bookmark-links');
   const links = Array.from(list.querySelectorAll('a'));
   const coarse = matchMedia('(pointer: coarse)');
   let held = false;
   let timer;
 
-  function position() {
-    // When the top of the card scrolls away, keep the tab in the wide margin.
-    const pinned = innerWidth >= 1000 && nav.parentElement.getBoundingClientRect().top < 28;
-    nav.classList.toggle('pinned', pinned);
-    if (list.inert) return;
+  function fitRibbon() {
+    const top = ribbon.getBoundingClientRect().top;
+    // Once the semicircle is off screen, close the links below it too.
+    if (top + handle.offsetHeight <= 0) return false;
 
     // On short screens the links scroll inside the ribbon.
-    const room = Math.max(106, innerHeight - Math.max(0, ribbon.getBoundingClientRect().top) - 9);
+    const room = Math.max(106, innerHeight - Math.max(0, top) - 9);
     const trim = 42; // handle, divider and bottom padding
     const row = Math.min(coarse.matches ? 44 : 37, Math.max(31, Math.floor((room - trim) / links.length)));
     ribbon.style.setProperty('--row', row + 'px');
     ribbon.style.setProperty('--length', Math.min(room, links.length * row + trim) + 'px');
+    return true;
   }
 
   function show(open, keep = false) {
     clearTimeout(timer);
+    if (open) open = fitRibbon();
     held = open && keep;
     button.setAttribute('aria-expanded', String(open));
     list.inert = !open;
-    if (open) {
-      list.scrollTop = 0;
-      position();
-    }
+    if (open) list.scrollTop = 0;
     nav.classList.toggle('open', open);
   }
 
@@ -72,8 +71,9 @@
       case 'End': next = links.length - 1; break;
       default: return;
     }
-    event.preventDefault();
     if (list.inert) show(true, true);
+    if (list.inert) return; // Let the page handle the key when the tab is out of view.
+    event.preventDefault();
     const link = links[next % links.length];
     link.focus({ preventScroll: true });
     if (link.offsetTop < list.scrollTop) list.scrollTop = link.offsetTop;
@@ -82,8 +82,11 @@
     }
   });
 
+  function refit() {
+    if (!list.inert && !fitRibbon()) show(false);
+  }
+
   nav.hidden = false;
-  position();
-  window.addEventListener('scroll', position, { passive: true });
-  window.addEventListener('resize', position);
+  window.addEventListener('scroll', refit, { passive: true });
+  window.addEventListener('resize', refit);
 })();

@@ -646,7 +646,7 @@ ul.fa-ul { padding-left: 0; }
   --ribbon: #ae3c2b;
   --drawing: #fff2da;
   --edge: 28px;
-  --axis: 58px;
+  --axis: 77px;
   --above: 20px;
   position: relative;
   height: 0;
@@ -687,7 +687,7 @@ ul.fa-ul { padding-left: 0; }
 }
 
 /* Fade the narrow slice of text behind the open bookmark. */
-.page__container .bookmark:not(.pinned) .bookmark__ribbon::after {
+.page__container .bookmark .bookmark__ribbon::after {
   content: "";
   pointer-events: none;
   position: absolute;
@@ -698,7 +698,7 @@ ul.fa-ul { padding-left: 0; }
   mask-image: linear-gradient(transparent, black 17px, black calc(100% - 17px), transparent);
   opacity: 0;
 }
-.page__container .bookmark.open:not(.pinned) .bookmark__ribbon::after { opacity: 1; }
+.page__container .bookmark.open .bookmark__ribbon::after { opacity: 1; }
 
 /* The visible half-circle has a larger, stationary tap target. */
 .bookmark button {
@@ -777,15 +777,6 @@ ul.fa-ul { padding-left: 0; }
   transform: scale(.75);
   z-index: -1;
 }
-#bookmark-links a[aria-current]::after {
-  content: "";
-  position: absolute;
-  left: 3px;
-  width: 3px;
-  height: 3px;
-  border-radius: 50%;
-  background: var(--drawing);
-}
 #bookmark-links a[target="_blank"] { margin-top: 7px; }
 #bookmark-links a[target="_blank"]::after {
   content: "";
@@ -798,7 +789,6 @@ ul.fa-ul { padding-left: 0; }
 }
 #bookmark-links a:is(:hover, :focus-visible) { color: var(--ribbon); }
 #bookmark-links a:is(:hover, :focus-visible)::before { opacity: 1; transform: scale(1); }
-#bookmark-links a[aria-current]:is(:hover, :focus-visible)::after { opacity: 0; }
 
 #bookmark-links svg {
   width: 21px;
@@ -814,13 +804,9 @@ ul.fa-ul { padding-left: 0; }
 #bookmark-links .solid { fill: currentColor; stroke-width: 1; }
 #bookmark-links .fine { stroke-width: 1.25; }
 
-@media (min-width: 1000px) {
-  .bookmark { position: sticky; top: 28px; }
-  .bookmark.pinned { --axis: -32px; }
-}
 @media (max-width: 700px) {
-  .bookmark { --edge: 8px; --axis: 50px; --above: 14px; }
-  .page__title-container { box-sizing: border-box; text-align: left; padding-right: 67px; }
+  .bookmark { --edge: 8px; --axis: 60px; --above: 14px; }
+  .page__title-container { box-sizing: border-box; text-align: left; padding-right: 77px; }
   .page__title-container h1 { min-width: 0; text-wrap: balance; }
 }
 @media (max-width: 665px) {
@@ -842,3 +828,96 @@ ul.fa-ul { padding-left: 0; }
   .bookmark { --ribbon: ButtonText; --drawing: ButtonFace; --focus-color: Highlight; forced-color-adjust: none; }
 }
 @media print { .bookmark { display: none; } }
+
+/* The meeting calendar on Home and Teaching. */
+a.snark-calendar {
+  --edge: #69291c;
+  --shadow: #dfaa77;
+  --page: #fbebcb;
+  --ink: #744231;
+  --mark: #b63721;
+  --wire: #f8dfaf;
+  --fur: #182748;
+  --rim: #182748;
+  --tuft: #182748;
+  --eye: #fff9e6;
+  --shade: #4e140e40;
+  position: fixed;
+  right: max(17px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border-radius: 12px;
+  z-index: 10;
+  touch-action: manipulation;
+}
+@media (prefers-color-scheme: dark) {
+  a.snark-calendar {
+    --edge: #d6b575;
+    --shadow: #6b4c29;
+    --page: #211b14;
+    --ink: #e7ce99;
+    --mark: #ffb079;
+    --wire: var(--card-background);
+    --fur: #293957;
+    --rim: #516588;
+    --tuft: #849bc1;
+    --eye: #ffe098;
+    --shade: #0009;
+  }
+}
+@media (max-width: 700px) {
+  a.snark-calendar {
+    width: 58px;
+    height: 58px;
+    right: max(10px, env(safe-area-inset-right));
+    bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  main.home:has(~ .snark-calendar) { margin-bottom: 93px; }
+}
+.snark-calendar svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: var(--ink);
+  overflow: visible;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px var(--shade));
+  forced-color-adjust: none;
+}
+a.snark-calendar:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 1px;
+  box-shadow: 0 0 0 4px var(--card-background);
+}
+.snark-calendar .visitor { transform: translateY(27px); }
+.snark-calendar .paws {
+  opacity: 0;
+  transform-origin: 32px 15px;
+  transform: translateY(2.4px) scaleY(.1);
+}
+.snark-calendar:is(:hover, :focus-visible, :active) .visitor { transform: translateY(0); }
+.snark-calendar:is(:hover, :focus-visible, :active) .paws {
+  opacity: 1;
+  transform: translateY(0) scaleY(1);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .snark-calendar .visitor { transition: transform .32s cubic-bezier(.42,0,.91,.65); }
+  .snark-calendar .paws { transition: transform .14s, opacity .12s; }
+  .snark-calendar:is(:hover, :focus-visible, :active) .visitor {
+    transition: transform .6s cubic-bezier(.18,.67,.23,1.13);
+  }
+  .snark-calendar:is(:hover, :focus-visible, :active) .paws {
+    transition: transform .2s .21s, opacity .16s .21s;
+  }
+  .snark-calendar:is(:hover, :focus-visible, :active) .eyes {
+    transform-origin: 0 -16.7px;
+    animation: calendar-blink .22s .94s 1 both;
+  }
+  @keyframes calendar-blink {
+    0%, 100% { transform: scaleY(1); }
+    49%, 57% { transform: scaleY(.08); }
+  }
+}
+@media print { .snark-calendar { display: none; } }

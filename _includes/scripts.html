@@ -17,15 +17,11 @@
 </script>
 {% endif %}
 {% if page.calendar and site.data.profile.calendar %}
+{% include calendar.html %}
 <script>
   window.Koalendar = window.Koalendar || function() { (Koalendar.props = Koalendar.props || []).push(arguments); };
 </script>
 <script async src="https://koalendar.com/assets/widget.js"></script>
-<script>
-  Koalendar('widget', {
-    url: {{ site.data.profile.calendar | jsonify }}, text: '', shape: 'rounded-full',
-    backgroundColor: '#27548A', textColor: '#FFFFFF', position: 'bottom-right', icon: 'calendar'
-  });
-</script>
+<script>Koalendar('init');</script>
 {% endif %}
 {% endunless %}

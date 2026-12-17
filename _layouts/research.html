@@ -5,8 +5,8 @@ layout: page
 {% for section in page.sections %}
   {% assign selected = site.data.papers | where_exp: "p", "section.statuses contains p.status" %}
   {% if selected.size > 0 %}
-    <details class="expandable">
-      <summary>{{ section.title | escape }}</summary>
+    <details class="expandable" name="sections">
+      <summary>{{ section.title | escape }} <span class="section-count">{{ selected.size }}</span></summary>
       <div class="expandable__content">
         {% include paper-list.html papers=selected %}
       </div>

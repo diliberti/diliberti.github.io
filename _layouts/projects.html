@@ -10,7 +10,7 @@ layout: page
         <h2 id="{{ area[0] | slugify }}">{{ area[0] | escape }}</h2>
         {{ area[1] | markdownify }}
         {% for project in projects %}
-          <details class="expandable" id="{{ project.slug }}">
+          <details class="expandable" name="sections" id="{{ project.slug }}">
             <summary>{{ project.title | escape }}</summary>
             <div class="expandable__content">
               {{ project.content | markdownify }}
@@ -22,4 +22,3 @@ layout: page
     {% endif %}
   {% endfor %}
 </article>
-<script src="{{ '/assets/js/sections.js' | relative_url }}" defer></script>

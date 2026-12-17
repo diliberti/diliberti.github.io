@@ -6,8 +6,8 @@ layout: page
 {% for group in page.groups %}
   {% assign records = site.data.supervision | where: 'level', group[0] %}
   {% if records.size > 0 %}
-    <details class="expandable">
-      <summary>{{ group[1] | escape }}</summary>
+    <details class="expandable" name="sections">
+      <summary>{{ group[1] | escape }} <span class="section-count">{{ records.size }}</span></summary>
       <div class="expandable__content">
         <ul class="fa-ul ul__links">
           {% for record in records %}

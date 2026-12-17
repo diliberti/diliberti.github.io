@@ -1,5 +1,6 @@
 ---
 layout: library
+calendar: true
 title: Books at the Library
 permalink: /Teaching/Library.html
 parent: {label: Teaching, url: /Teaching/Teaching.html}

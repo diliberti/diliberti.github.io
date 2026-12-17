@@ -1,6 +1,7 @@
 ---
 layout: page
 wide: true
+calendar: true
 analytics: true
 title: Suggested Readings
 parent: {label: Teaching, url: /Teaching/Teaching.html}

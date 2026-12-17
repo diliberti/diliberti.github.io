@@ -164,7 +164,7 @@ The `.home .signature > a` rule in `style.css` requests Snell Roundhand just for
 
 Update `cv.pdf` in place to keep its address. To change the portrait use `_data/home.yml`. Set `night_hover` under `portrait` if a separate dark animation becomes available. The homepage script in `assets/js/portrait.js` handles the hover effect. The switches `calendar: true` and `analytics: true` apply per page in `_includes/scripts.html`.
 
-The booking link reads `calendar` from `_data/profile.yml`. Its drawing is in `_includes/calendar.html`. The `.snark-calendar` rules in `style.css` control both colour schemes and the Snark that peeks out on hover or keyboard focus.
+The booking link reads `calendar` from `_data/profile.yml`. Home, Suggested Readings and Books at the Library enable it in their front matter. The default in `_config.yml` covers every page in `courses/`, including the archive and new course editions. The drawing is in `_includes/calendar.html`. In `style.css`, the bookmark and calendar share `--control-ink` and `--control-paper` in each colour scheme. The `.snark-calendar` rules also control the Snark that peeks out on hover or keyboard focus.
 
 The occasional Snarks on Home, Research, Teaching and About share the settings at the top of `assets/js/snarks.js`. Set `scale` for their size, `chance` for the probability per page and `wait` for the number of seconds in view before any entrance. Each page gets one draw per tab visit, with at most one sighting across the four pages. A visit expires after 30 minutes of inactivity. The drawings in `assets/js/snark-art.js` load only after a successful draw. Teaching uses the existing GIF, so check the landing among the leaves if you replace that picture.
 

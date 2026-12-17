@@ -9,6 +9,11 @@ kramdown:
   smart_quotes: ["apos", "apos", "quot", "quot"]
 relative_links:
   enabled: false
+defaults:
+  - scope:
+      path: "courses"
+    values:
+      calendar: true
 exclude: [MAINTENANCE.md, MIGRATION.md, README.md, Gemfile, Gemfile.lock, vendor, node_modules]
 collections:
   projects:

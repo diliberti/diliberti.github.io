@@ -5,6 +5,8 @@
   --itaca-glow: 0.375;
   --page-background: #C6533F;
   --card-background: #F7EEDB;
+  --control-ink: #A87866; /* 75% terracotta (#8D503F), 25% card background */
+  --control-paper: #F2DDCA;
   --text-color: #3A231F;
   --heading-color: #B93424;
   --link-color: #A32D23;
@@ -23,6 +25,8 @@
     --itaca-glow: 0.225;
     --page-background: #090807;
     --card-background: #1C1815;
+    --control-ink: #8A7B65; /* 75% linen (#AF9C80), 25% card background */
+    --control-paper: var(--card-background);
     --text-color: #EEE9DB;
     --heading-color: #EEE9DB;
     --link-color: #D8BC75;
@@ -643,18 +647,14 @@ ul.fa-ul { padding-left: 0; }
 
 /* The bookmark hangs from the frame of each internal page. */
 .bookmark {
-  --ribbon: #ae3c2b;
-  --drawing: #fff2da;
+  --ribbon: var(--control-ink);
+  --drawing: var(--control-paper);
   --edge: 28px;
   --axis: 77px;
   --above: 20px;
   position: relative;
   height: 0;
   z-index: 6;
-}
-
-@media (prefers-color-scheme: dark) {
-  .bookmark { --ribbon: #d3b16c; --drawing: #261c12; }
 }
 
 .bookmark * { box-sizing: border-box; }
@@ -829,14 +829,14 @@ ul.fa-ul { padding-left: 0; }
 }
 @media print { .bookmark { display: none; } }
 
-/* The meeting calendar on Home and Teaching. */
+/* The calendar reverses the bookmark's ink and paper. */
 a.snark-calendar {
-  --edge: #69291c;
-  --shadow: #dfaa77;
-  --page: #fbebcb;
-  --ink: #744231;
-  --mark: #b63721;
-  --wire: #f8dfaf;
+  --edge: var(--control-ink);
+  --shadow: color-mix(in srgb, var(--control-ink) 35%, var(--control-paper));
+  --page: var(--control-paper);
+  --ink: var(--control-ink);
+  --mark: var(--control-ink);
+  --wire: var(--control-paper);
   --fur: #182748;
   --rim: #182748;
   --tuft: #182748;
@@ -854,12 +854,6 @@ a.snark-calendar {
 }
 @media (prefers-color-scheme: dark) {
   a.snark-calendar {
-    --edge: var(--text-color);
-    --shadow: var(--content-border);
-    --page: var(--card-background);
-    --ink: var(--text-color);
-    --mark: var(--text-color);
-    --wire: var(--card-background);
     --fur: #293957;
     --rim: #516588;
     --tuft: #849bc1;
@@ -874,7 +868,15 @@ a.snark-calendar {
     right: max(10px, env(safe-area-inset-right));
     bottom: max(10px, env(safe-area-inset-bottom));
   }
-  main.home:has(~ .snark-calendar) { margin-bottom: 93px; }
+  main.home:has(.signature):has(~ .snark-calendar) { margin-bottom: 93px; }
+}
+/* When the side margin is narrow, keep the calendar clear of course links. */
+@media (max-width: 1040px) {
+  main:has(.bookmark) ~ a.snark-calendar {
+    display: block;
+    position: static;
+    margin: 40px max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) auto;
+  }
 }
 .snark-calendar svg {
   display: block;

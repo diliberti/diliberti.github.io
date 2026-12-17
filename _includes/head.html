@@ -1,6 +1,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.browser_title | default: page.title | default: site.data.profile.name | escape }}</title>
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/glyphs/snark.png' | relative_url }}">
+<script>
+  (() => {
+    const icon = document.querySelector('link[rel="icon"]');
+    const day = icon.href;
+    const night = {{ '/glyphs/snark-night.png' | relative_url | jsonify }};
+    const scheme = window.matchMedia('(prefers-color-scheme: dark)');
+    const update = () => { icon.href = scheme.matches ? night : day; };
+    update();
+    scheme.addEventListener('change', update);
+  })();
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
 {% if page.layout == 'home' %}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">{% endif %}
 <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">

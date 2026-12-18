@@ -850,6 +850,29 @@ a.itaca-link {
     --shade: #0009;
   }
 }
+/* Keep both links below the card on phones, including in landscape. */
+@media screen and (max-width: 700px), screen and (pointer: coarse) and (max-height: 540px) {
+  body.home__body:has(> .home__footer) {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+  main.home:has(+ .home__footer) { margin-bottom: 44px; }
+  .home__footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+    margin-top: auto;
+    padding-right: max(10px, env(safe-area-inset-right));
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  .home__footer a {
+    position: static;
+    transform: none;
+  }
+}
 @media (max-width: 700px) {
   a.snark-calendar, a.itaca-link {
     width: 58px;
@@ -857,8 +880,7 @@ a.itaca-link {
     right: max(10px, env(safe-area-inset-right));
     bottom: max(10px, env(safe-area-inset-bottom));
   }
-  a.itaca-link { transform: translateX(calc(-100% - 4px)); }
-  main.home:has(.signature):has(~ .snark-calendar) { margin-bottom: 93px; }
+  main.home:has(+ .home__footer) { margin-block: 16px; }
 }
 /* When the side margin is narrow, keep the calendar clear of course links. */
 @media (max-width: 1040px) {

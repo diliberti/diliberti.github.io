@@ -30,7 +30,12 @@ layout: default
 </main>
 {%- if page.layout == 'home' %}
   {% assign itaca = site.data.community | where: 'name', 'ItaCa' | first %}
-  <a class="itaca-link" href="{{ itaca.url | escape }}" target="_blank" rel="noopener noreferrer">
-    <img src="glyphs/itaca.svg" alt="ItaCa, the Italian community of category theorists" width="1007" height="813">
-  </a>
+  <footer class="home__footer">
+    <a class="itaca-link" href="{{ itaca.url | escape }}" target="_blank" rel="noopener noreferrer">
+      <img src="glyphs/itaca.svg" alt="ItaCa, the Italian community of category theorists" width="1007" height="813">
+    </a>
+    {% if page.calendar and site.data.profile.calendar and site.offline != true %}
+      {% include calendar.html %}
+    {% endif %}
+  </footer>
 {% endif %}

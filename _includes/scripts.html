@@ -17,7 +17,7 @@
 </script>
 {% endif %}
 {% if page.calendar and site.data.profile.calendar %}
-{% include calendar.html %}
+{% unless page.layout == 'home' %}{% include calendar.html %}{% endunless %}
 <script>
   window.Koalendar = window.Koalendar || function() { (Koalendar.props = Koalendar.props || []).push(arguments); };
 </script>

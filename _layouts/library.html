@@ -9,7 +9,8 @@ layout: page
       <ul>
         {% for book in subject[1] %}
           <li>
-            <span><cite>{{ book.title | escape }}</cite>. {{ book.by | escape }}.</span>
+            <cite>{{ book.title | escape }}</cite>
+            <span class="author">{{ book.by | escape }}</span>
             <span class="copies">{{ book.copies }} {% if book.copies == 1 %}copy{% else %}copies{% endif %}{% if book.forthcoming %} <em>coming soon</em>{% endif %}</span>
           </li>
         {% endfor %}

@@ -437,7 +437,8 @@ main details p { line-height: 1.32; }
   margin-bottom: 0.4rem;
 }
 
-body .expandable__content a {
+body .expandable__content a,
+.student-name {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
@@ -584,16 +585,28 @@ ul.fa-ul { padding-left: 0; }
 .library section + section { margin-top: 1.4rem; }
 .library li {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 5.5rem;
+  grid-template-columns: minmax(0, 1fr) 216px 66px;
   align-items: baseline;
-  gap: .75rem;
-  padding: .25rem 0;
+  gap: 16px;
+  padding: 5px 0;
   font-size: 18px;
   line-height: 1.25;
   text-align: left;
 }
-.library .copies { text-align: right; font-size: 16px; }
-.library .copies em { display: block; font-size: 15px; color: var(--heading-color); }
+.library cite { font-style: normal; }
+.library :is(cite, .author) { text-wrap: pretty; }
+.library .author {
+  font-size: 17px;
+  font-style: italic;
+  color: color-mix(in srgb, var(--text-color) 85%, var(--card-background));
+}
+.library .copies {
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+.library .copies em { display: block; white-space: normal; font-size: 15px; color: var(--heading-color); }
 
 .projects section > details:first-of-type { margin-top: .5rem; }
 .projects section > p:last-of-type { margin-bottom: .3rem; }
@@ -644,7 +657,9 @@ ul.fa-ul { padding-left: 0; }
   main details .fa-ul { --fa-li-margin: 1.65em; --fa-li-width: 1.8em; }
   .reading-topic { margin-left: 1rem; }
   .with-parent ~ p, .reading-topic > p, .projects p, .library p { line-height: 1.35; }
-  .library li { grid-template-columns: minmax(0, 1fr) 4.8rem; gap: .5rem; padding: .4rem 0; }
+  .library li { grid-template-columns: minmax(0, 1fr) max-content; gap: 2px 14px; padding: 7px 0; }
+  .library .author { grid-column: 1; grid-row: 2; }
+  .library .copies { grid-column: 2; grid-row: 1; }
 }
 
 /* The bookmark hangs from the frame of each internal page. */

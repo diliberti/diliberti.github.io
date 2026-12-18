@@ -1,7 +1,11 @@
 {% assign s = include.item %}
 <li><p>
   <span class="fa-li">{% include icon.html name="worm" %}</span>
-  <u>{% include link.html url=s.homepage text=s.student %}</u>,
+  {% if s.homepage and s.homepage != empty -%}
+    {% include link.html url=s.homepage text=s.student %}
+  {%- else -%}
+    <span class="student-name">{{ s.student | escape }}</span>
+  {%- endif %},
   {% if s.project %}{{ s.project | escape }}. Thesis: {% endif %}
   {% if s.role %}{{ s.role | escape }} {% endif %}<i>{% include link.html url=s.url text=s.title %}</i>.
   {{ s.degree | escape }}. {{ s.institution | escape }}.

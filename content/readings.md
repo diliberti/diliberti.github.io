@@ -4,7 +4,7 @@ wide: true
 calendar: true
 analytics: true
 title: Suggested Readings
-parent: {label: Teaching, url: /Teaching/Teaching.html}
+parent: {url: /Teaching/Teaching.html}
 sections:
   ltt: {title: Logic, icon: crow}
   ct: {title: Category Theory, icon: kiwi-bird}

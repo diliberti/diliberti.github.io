@@ -621,13 +621,15 @@ ul.fa-ul { padding-left: 0; }
 }
 .reading-tools button:enabled:hover, .parent-link:hover, .permalink a:hover { text-decoration: underline; text-underline-offset: .15em; }
 .reading-tools button:focus-visible { outline: 2px solid var(--focus-color); }
+.reading summary::before { flex-basis: 0; }
 .reading summary :is(h2,h3) { min-width: 0; color: inherit; font: inherit; }
 .reading > summary h2 {
   display: flex;
   align-items: center;
   gap: .65rem;
 }
-.reading > summary i { text-align: center; flex: 0 0 1.4rem; font-size: 17px; }
+/* WebKit needs the icon width when measuring the heading, before flex layout. */
+.reading > summary i { text-align: center; width: 1.4rem; flex: none; font-size: 17px; }
 .reading[open] { padding-bottom: .65rem; }
 .reading-topic { margin-left: 2rem; }
 .reading-topic[open] { margin-bottom: 1.3rem; }

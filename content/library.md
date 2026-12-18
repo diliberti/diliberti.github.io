@@ -3,7 +3,7 @@ layout: library
 calendar: true
 title: Books at the Library
 permalink: /Teaching/Library.html
-parent: {label: Teaching, url: /Teaching/Teaching.html}
+parent: {url: /Teaching/Teaching.html}
 books:
   General Mathematics:
     - {title: "Algebra, Chapter 0", by: Aluffi, copies: 1}

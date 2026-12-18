@@ -1,6 +1,7 @@
 ---
 layout: supervision
 title: Supervision
+calendar: true
 analytics: true
 topics:
   - Categorical Logic and Logic.

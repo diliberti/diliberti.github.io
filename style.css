@@ -2,7 +2,6 @@
 :root {
   color-scheme: light;
   --glyph-strength: 0.50;
-  --itaca-glow: 0.375;
   --page-background: #C6533F;
   --card-background: #F7EEDB;
   --control-ink: #A87866; /* 75% terracotta (#8D503F), 25% card background */
@@ -22,7 +21,6 @@
   :root {
     color-scheme: dark;
     --glyph-strength: 0.30;
-    --itaca-glow: 0.225;
     --page-background: #090807;
     --card-background: #1C1815;
     --control-ink: #8A7B65; /* 75% linen (#AF9C80), 25% card background */
@@ -215,7 +213,7 @@ main > .card__wrapper {
   .snark-cameo { display: none; }
 }
 
-/* Homepage only. The wrapper isolates these glyphs behind its frame (z-index: -1). */
+/* Homepage only. The Gothenburg seal sits behind the frame (z-index: -1). */
 .card__glyph {
   display: none;
 }
@@ -238,51 +236,6 @@ main > .card__wrapper {
     width: 218.35px;
     opacity: calc(.92 * var(--glyph-strength));
     --offset: 73.10%, -47.28%;
-  }
-
-  /* Keep the tucked-in part of the link behind the card's frame. */
-  .home .card__wrapper:has(> .card__glyph--itaca)::before {
-    pointer-events: auto;
-  }
-
-  a.card__glyph--itaca {
-    bottom: -28px;
-    left: -28px;
-    width: 232px;
-    --offset: -82%, 27%;
-    padding: 0;
-    pointer-events: auto;
-  }
-
-  .card__glyph--itaca img {
-    display: block;
-    width: 100%;
-    height: auto;
-    --rest: calc(.365 * var(--glyph-strength));
-    opacity: var(--rest);
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .card__glyph--itaca img { --rest: calc(.245 * var(--glyph-strength)); }
-  }
-
-  .card__glyph--itaca:is(:hover, :focus-visible) img {
-    /* Blend towards the original glow. Image opacity also affects the shadow. */
-    --lit: calc(var(--rest) + (.62 - var(--rest)) * var(--itaca-glow));
-    --halo: calc(.65 * .62 * var(--itaca-glow) / var(--lit));
-    opacity: var(--lit);
-    filter: drop-shadow(0 0 8px rgb(255 215 145 / var(--halo)));
-  }
-
-  .card__glyph--itaca:focus-visible {
-    outline: 2px solid #fff1cb;
-    outline-offset: 3px;
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .card__glyph--itaca img {
-      transition: opacity .2s ease, filter .2s ease;
-    }
   }
 }
 
@@ -859,6 +812,8 @@ a.snark-calendar {
   --rim: #182748;
   --tuft: #182748;
   --eye: #fff9e6;
+}
+a.snark-calendar, a.itaca-link {
   --shade: #4e140e40;
   position: fixed;
   right: max(17px, env(safe-area-inset-right));
@@ -870,22 +825,39 @@ a.snark-calendar {
   z-index: 10;
   touch-action: manipulation;
 }
+/* On the homepage the sail sits one button width to the left of the calendar. */
+a.itaca-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(calc(-100% - 5px));
+}
+.itaca-link img {
+  display: block;
+  width: 85%;
+  height: auto;
+  transform: translateY(1px);
+  filter: drop-shadow(0 2px 2px var(--shade));
+}
 @media (prefers-color-scheme: dark) {
   a.snark-calendar {
     --fur: #293957;
     --rim: #516588;
     --tuft: #849bc1;
     --eye: #ffe098;
+  }
+  a.snark-calendar, a.itaca-link {
     --shade: #0009;
   }
 }
 @media (max-width: 700px) {
-  a.snark-calendar {
+  a.snark-calendar, a.itaca-link {
     width: 58px;
     height: 58px;
     right: max(10px, env(safe-area-inset-right));
     bottom: max(10px, env(safe-area-inset-bottom));
   }
+  a.itaca-link { transform: translateX(calc(-100% - 4px)); }
   main.home:has(.signature):has(~ .snark-calendar) { margin-bottom: 93px; }
 }
 /* When the side margin is narrow, keep the calendar clear of course links. */
@@ -906,7 +878,7 @@ a.snark-calendar {
   filter: drop-shadow(0 2px 2px var(--shade));
   forced-color-adjust: none;
 }
-a.snark-calendar:focus-visible {
+a.snark-calendar:focus-visible, a.itaca-link:focus-visible {
   outline: 2px solid var(--text-color);
   outline-offset: 1px;
   box-shadow: 0 0 0 4px var(--card-background);
@@ -940,4 +912,4 @@ a.snark-calendar:focus-visible {
     49%, 57% { transform: scaleY(.08); }
   }
 }
-@media print { .snark-calendar { display: none; } }
+@media print { a.snark-calendar, a.itaca-link { display: none; } }

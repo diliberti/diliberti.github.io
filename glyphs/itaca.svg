@@ -5,9 +5,9 @@
   <desc id="itaca-compatto-descrizione">Una nave disegnata con il carattere よ. A sinistra dell’albero si legge Ita, nella vela sono ritagliate le lettere Ca.</desc>
   <!-- Progetto-ItaCa/Progetto-ItaCa.github.io, _archive/images/ItaCa-compatto.svg (705d23a). -->
   <style>
-    #itaca-compatto-nave, #itaca-compatto-Ita, #itaca-compatto-vela { fill: #611d14; }
+    #itaca-compatto-nave, #itaca-compatto-Ita, #itaca-compatto-vela { fill: #F2DDCA; }
     @media (prefers-color-scheme: dark) {
-      #itaca-compatto-nave, #itaca-compatto-Ita, #itaca-compatto-vela { fill: #d8bc75; }
+      #itaca-compatto-nave, #itaca-compatto-Ita, #itaca-compatto-vela { fill: #8A7B65; }
     }
   </style>
   <defs>
@@ -33,7 +33,7 @@
       C 41,69 32,78 32,91
       C 32,101 38,107 47,107
       Q 56,107 62,97 Z"/>
-    <!-- Knock the letters out of the sail so its inner edges cast the same halo. -->
+    <!-- Cut the letters out of the sail. -->
     <mask id="itaca-compatto-cutout" maskUnits="userSpaceOnUse" x="136" y="207" width="1007" height="813" mask-type="luminance">
       <rect x="136" y="207" width="1007" height="813" fill="white"/>
       <g id="itaca-compatto-Ca" transform="translate(0 674)" fill="black">

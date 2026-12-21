@@ -191,12 +191,34 @@ philosophy:
     note: by *Quine*.
   - text: Naming and Necessity.
     note: by *Kripke*.
+  - text: Course in General Linguistics.
+    note: by *de Saussure*.
+  - text: The Essential Peirce, vols. I–II.
+    note: by *Peirce*.
+  - text: Prolegomena to a Theory of Language.
+    note: by *Hjelmslev*.
+  - text: Elements of Semiology.
+    note: by *Barthes*.
+  - text: Structural Semantics.
+    note: by *Greimas*.
   - text: A Theory of Semiotics.
     note: by *Eco*.
   - text: Semiotics and the Philosophy of Language.
     note: by *Eco*.
-  - text: Prolegomena to a Theory of Language.
-    note: by *Hjelmslev*.
+  - text: 'Universe of the Mind: A Semiotic Theory of Culture.'
+    note: by *Lotman*.
+  - text: Substance and Function.
+    note: by *Cassirer*.
+  - text: The Philosophy of Symbolic Forms, vols. I–III.
+    note: by *Cassirer*.
+  - text: Language and Myth.
+    note: by *Cassirer*.
+  - text: Philosophy in a New Key.
+    note: by *Langer*.
+  - text: Primitive Classification.
+    note: by *Durkheim and Mauss*.
+  - text: The Elementary Structures of Kinship.
+    note: by *Lévi-Strauss*.
   - text: Philosophical Aspects of Intuitionistic Type Theory.
     note: by *Martin-Löf*, edited and transferred to LaTeX by Klev.
   - text: '[Bibliography on Philosophy of Language](http://www.ucl.ac.uk/philosophy/LPSG/Language.htm).'

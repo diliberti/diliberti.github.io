@@ -201,7 +201,7 @@ main > .card__wrapper {
 }
 
 /* Optional artwork floats above the page. Links and headings stay clickable. */
-.snark-cameo {
+.snark-cameo, .mans-cameo {
   position: absolute;
   z-index: 3;
   overflow: hidden;
@@ -210,7 +210,7 @@ main > .card__wrapper {
 }
 
 @media print, (forced-colors: active) {
-  .snark-cameo { display: none; }
+  .snark-cameo, .mans-cameo { display: none; }
 }
 
 /* Homepage only. The Gothenburg seal sits behind the frame (z-index: -1). */

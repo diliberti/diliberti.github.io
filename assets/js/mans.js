@@ -14,13 +14,16 @@
     sessionStorage.setItem(key, String(now));
     if (last > 0 && now - last < idle) return;
   } catch { /* Without storage, each page load gets one draw. */ }
-  if (Math.random() >= chance) return;
+  // Split the same draw evenly between Gothenburg Wind and The Lost Hat.
+  const draw = Math.random();
+  if (draw >= chance) return;
+  const scene = draw < chance / 2 ? import('./mans-art.js') : import('./mans-lost-hat.js');
 
   const loaded = picture.complete ? null : new Promise(resolve => {
     picture.addEventListener('load', resolve, { once: true });
     picture.addEventListener('error', resolve, { once: true });
   });
-  Promise.all([import('./mans-art.js'), loaded, document.fonts.ready]).then(([art]) => {
+  Promise.all([scene, loaded, document.fonts.ready]).then(([art]) => {
     if (picture.naturalWidth) play(art);
   }).catch(() => { /* An unavailable decoration must never interrupt the page. */ });
 

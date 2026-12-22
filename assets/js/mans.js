@@ -1,6 +1,6 @@
 // Home has a single optional visitor. Record the draw even on a quiet visit.
 (() => {
-  const chance = 1 / 5;
+  const chance = 0.30;
   const wait = 5; // Seconds with the perch in view.
   const key = 'diliberti.mans';
   const idle = 30 * 60 * 1000;
@@ -14,10 +14,14 @@
     sessionStorage.setItem(key, String(now));
     if (last > 0 && now - last < idle) return;
   } catch { /* Without storage, each page load gets one draw. */ }
-  // Split the same draw evenly between Gothenburg Wind and The Lost Hat.
+  // Reuse the visit's draw. Each available scene has an equal share.
   const draw = Math.random();
   if (draw >= chance) return;
-  const scene = draw < chance / 2 ? import('./mans-art.js') : import('./mans-lost-hat.js');
+  const night = matchMedia('(prefers-color-scheme: dark)');
+  const choice = Math.floor((draw / chance) * (night.matches ? 3 : 2));
+  const nightShift = choice === 2;
+  const scene = nightShift ? import('./mans-night-shift.js')
+    : choice === 0 ? import('./mans-art.js') : import('./mans-lost-hat.js');
 
   const loaded = picture.complete ? null : new Promise(resolve => {
     picture.addEventListener('load', resolve, { once: true });
@@ -30,7 +34,6 @@
   function play(art) {
     const card = picture.closest('.card__wrapper');
     const lastLink = card.querySelector('.card__info nav li:last-child');
-    const night = matchMedia('(prefers-color-scheme: dark)');
     const narrow = matchMedia('(max-width: 700px)');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const canvas = document.createElement('canvas');
@@ -48,6 +51,7 @@
     // The card border is a pseudo-element. On phones use the gap above the
     // portrait instead, leaving the page layout and the links undisturbed.
     function place() {
+      if (nightShift && !night.matches) return stop();
       pause();
       const small = narrow.matches;
       const box = (small ? picture : card).getBoundingClientRect();
@@ -56,11 +60,12 @@
       const screen = document.documentElement.clientWidth;
       const w = box.width - 2 * inset;
       const room = small ? box.top - lastLink.getBoundingClientRect().bottom : baseline;
-      const h = Math.min(small ? 43 : 72, (room - 2) / 1.27, w * .174);
+      // Allow for the shooting star above Måns and the lantern glow below him.
+      const h = Math.min(small ? 43 : 72, (room - 2) / (nightShift ? 1.39 : 1.27), w * .174);
       if (!(h > 0)) return stop();
       layout = { x0: box.left + scrollX + inset, w, h, screen, small };
-      above = Math.ceil(h * 1.35);
-      const height = above + Math.ceil(h * .17);
+      above = Math.ceil(nightShift ? Math.min(room - (small ? 1 : 0), h * 1.72) : h * 1.35);
+      const height = above + Math.ceil(h * (nightShift ? 1.11 : .17));
       ratio = Math.max(2, Math.min(3, devicePixelRatio));
       canvas.width = Math.round(screen * ratio);
       canvas.height = Math.round(height * ratio);
@@ -98,7 +103,7 @@
 
     function visibility() {
       const y = baseline - scrollY;
-      if (document.hidden || y < layout.h || y + 3 > innerHeight) return pause();
+      if (document.hidden || y < layout.h * (nightShift ? 1.34 : 1) || y + 3 > innerHeight) return pause();
       if (since !== null || handlers.signal.aborted) return;
       since = performance.now();
       draw();

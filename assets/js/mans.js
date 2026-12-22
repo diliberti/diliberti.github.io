@@ -1,7 +1,7 @@
 // Home has a single optional visitor. Record the draw even on a quiet visit.
 (() => {
   const chance = 0.30;
-  const wait = 5; // Seconds with the perch in view.
+  const wait = 2; // Seconds with the perch in view.
   const key = 'diliberti.mans';
   const idle = 30 * 60 * 1000;
   const contrast = matchMedia('(forced-colors: active)');

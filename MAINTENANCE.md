@@ -168,7 +168,7 @@ The booking link reads `calendar` from `_data/profile.yml`. Home, Supervision, S
 
 On the homepage, `assets/js/mans.js` gives Måns a 30% chance per tab visit. In light mode, Gothenburg Wind (`mans-art.js`) and The Lost Hat (`mans-lost-hat.js`) each have a 15% chance. In dark mode, The Night Shift (`mans-night-shift.js`) joins them and each scene has a 10% chance. Switching to light mode ends The Night Shift. Changing themes, reloading or returning to Home within 30 minutes does not repeat the draw.
 
-Only the selected scene and its shared drawing code (`mans-drawing.js`) load on a successful draw. After five seconds in view, the scene plays along the card or, on narrow screens, the portrait. Visitors who prefer reduced motion see a still pose.
+Only the selected scene and its shared drawing code (`mans-drawing.js`) load on a successful draw. After two seconds in view, the scene plays along the card or, on narrow screens, the portrait. Visitors who prefer reduced motion see a still pose.
 
 The occasional Snarks on Research, Teaching and About share the settings at the top of `assets/js/snarks.js`. Set `scale` for their size, `chance` for the probability per page and `wait` for the number of seconds in view before any entrance. Each page gets one draw per tab visit, with at most one sighting across the three pages. A visit expires after 30 minutes of inactivity. The drawings in `assets/js/snark-art.js` load only after a successful draw. Teaching uses the existing GIF, so check the landing among the leaves if you replace that picture.
 

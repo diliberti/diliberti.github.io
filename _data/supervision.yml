@@ -27,6 +27,32 @@
   joint_with: Peter Lumsdaine
   completed: Summer 2026
 
+- student: Hok Ip Chow
+  level: master
+  title: Categorical approaches to Gödel-Löb Incompleteness
+  degree: Master in Logic
+  institution: Gothenburg University
+  joint_with: Lingyuan Ye
+
+- student: Oskar Emmerich
+  level: master
+  title: Fragments of propositional geometric logic
+  degree: Master in Logic
+  institution: Gothenburg University
+
+- student: Aiden Maddison
+  level: master
+  title: Generalisations of Hrushovski's group chunk theorem
+  degree: Master in Logic
+  institution: Gothenburg University
+  joint_with: Elliot Kaplan
+
+- student: Frank Tsai
+  level: master
+  title: Towards a modular proof of metatheorems of type theories
+  degree: Master in Logic
+  institution: Gothenburg University
+
 - student: Donglai Xie
   level: master
   title: Categorical Models of Dependent Type Theory with Morphisms between Types

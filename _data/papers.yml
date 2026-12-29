@@ -2,6 +2,12 @@
 # Update status, month, venue and venue_url to record publication.
 # Each programme can display a work as main or related. See MAINTENANCE.md.
 
+- title: "Mathematics in the age of artificial arvicolae"
+  arxiv: "2612.45288"
+  month: "2026-12"
+  status: preprint
+  label: New
+
 - title: "Logics vs Doctrines, a mirror symmetry"
   arxiv: "2610.29771"
   coauthors: [Umberto Tarantino, Lingyuan Ye]

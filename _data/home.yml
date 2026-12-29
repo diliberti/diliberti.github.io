@@ -11,6 +11,9 @@ icons:
   - image: melon.png
     label: Gaza
     url: https://en.wikipedia.org/wiki/Gaza_genocide
+  - icon: microscope
+    label: Mathematics in the age of artificial arvicolae
+    url: https://arxiv.org/abs/2612.45288
   - icon: robot
     label: Robot
     url: https://www.youtube.com/watch?v=Do_55I-LzfE

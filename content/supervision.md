@@ -18,7 +18,7 @@ quotation: https://www.youtube.com/embed/di7dZwidXZU
 permalink: /Supervisor/Supervisor.html
 ---
 
-I supervise Master and PhD students in the macro-topics below. See [Master Projects](/Supervisor/Projects.html) for a detailed list of possible thesis topics. If you do not like any of the projects in the list or you have some topic to suggest, feel free to contact me with any idea of yours, we will evaluate it together.
+I supervise Master and PhD students in the macro-topics below. See [Master Projects](/Supervisor/Projects.html) for a detailed list of possible thesis topics. If you do not like any of the projects in the list or you have some topic to suggest, feel free to contact me with any idea of yours, we will evaluate it together. For students interested in working with me, and wondering about my opinion about the use of AI, a lot can be inferred from [this paper](https://arxiv.org/abs/2612.45288) I wrote.
 
 {% include topics.html %}
 

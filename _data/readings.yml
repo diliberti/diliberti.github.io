@@ -187,10 +187,16 @@ misc_logic:
     note: by *Ciná and Endriss*.
 
 philosophy:
-  - text: Word and object.
+  - text: Word and Object.
     note: by *Quine*.
   - text: Naming and Necessity.
     note: by *Kripke*.
+  - text: Substance and Function.
+    note: by *Cassirer*.
+  - text: Philosophical Aspects of Intuitionistic Type Theory.
+    note: by *Martin-Löf*, edited and transferred to LaTeX by Klev.
+
+semiotics:
   - text: Course in General Linguistics.
     note: by *de Saussure*.
   - text: The Essential Peirce, vols. I–II.
@@ -205,32 +211,26 @@ philosophy:
     note: by *Eco*.
   - text: Semiotics and the Philosophy of Language.
     note: by *Eco*.
-  - text: 'Universe of the Mind: A Semiotic Theory of Culture.'
-    note: by *Lotman*.
-  - text: Substance and Function.
-    note: by *Cassirer*.
+  - text: 'Signifying Nothing: The Semiotics of Zero.'
+    note: by *Brian Rotman*.
+  - text: 'Mathematics as Sign: Writing, Imagining, Counting.'
+    note: by *Brian Rotman*.
+
+cultural_anthropology:
+  - text: Primitive Classification.
+    note: by *Durkheim and Mauss*.
+  - text: The Elementary Structures of Kinship.
+    note: by *Lévi-Strauss*.
   - text: The Philosophy of Symbolic Forms, vols. I–III.
     note: by *Cassirer*.
   - text: Language and Myth.
     note: by *Cassirer*.
   - text: Philosophy in a New Key.
     note: by *Langer*.
-  - text: Primitive Classification.
-    note: by *Durkheim and Mauss*.
-  - text: The Elementary Structures of Kinship.
-    note: by *Lévi-Strauss*.
+  - text: 'Universe of the Mind: A Semiotic Theory of Culture.'
+    note: by *Lotman*.
   - text: Simulacra and Simulation.
     note: by *Baudrillard*.
-  - text: 'Signifying Nothing: The Semiotics of Zero.'
-    note: by *Brian Rotman*.
-  - text: 'Mathematics as Sign: Writing, Imagining, Counting.'
-    note: by *Brian Rotman*.
-  - text: Philosophical Aspects of Intuitionistic Type Theory.
-    note: by *Martin-Löf*, edited and transferred to LaTeX by Klev.
-  - text: '[Bibliography on Philosophy of Language](http://www.ucl.ac.uk/philosophy/LPSG/Language.htm).'
-    note: by *The London Philosophy study guide*.
-  - text: '[Bibliography on Logic and Metaphysics](http://www.ucl.ac.uk/philosophy/LPSG/L&M.htm).'
-    note: by *The London Philosophy study guide*.
 
 stories:
   - text: Indiscrete Thoughts.

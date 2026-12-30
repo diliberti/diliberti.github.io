@@ -9,7 +9,7 @@ sections:
   ltt: {title: Logic, icon: crow}
   ct: {title: Category Theory, icon: kiwi-bird}
   cl: {title: Categorical Logic, icon: heart}
-  phil: {title: "Semantics, Semiotics and Philosophy of Language", icon: mortar-pestle}
+  phil: {title: "Language, Semiotics, Cultural Anthropology", icon: mortar-pestle}
   stuff: {title: Mathematical Readings, icon: carrot}
   misc: {title: Mathematical Stories, icon: fish}
 permalink: /Read/Read.html
@@ -203,7 +203,23 @@ A lot of very good mathematics does not lie in a book yet. This very short subse
 
 {% include reading-heading.html section="phil" %}
 
+{% include reading-topic.html id="philosophy-of-language-and-analytic-philosophy" title="Philosophy of Language and Analytic Philosophy" %}
+
 {% include resources.html items=site.data.readings.philosophy icon="ice-cream" %}
+
+</details>
+
+{% include reading-topic.html id="semiotics" title="Semiotics" %}
+
+{% include resources.html items=site.data.readings.semiotics icon="ice-cream" %}
+
+</details>
+
+{% include reading-topic.html id="cultural-anthropology" title="Cultural Anthropology" %}
+
+{% include resources.html items=site.data.readings.cultural_anthropology icon="ice-cream" %}
+
+</details>
 
 </details>
 

@@ -23,7 +23,7 @@ The sections below are fairly independent of each other with the exception of [C
 
 Sometimes links might be broken, please (do not?) contact me if they stop working. This page will never find its final version, and will be a *never ending work in progress*. If you like any of these topics, and you want to get in touch with me, just [drop me a line](mailto:{{ site.data.profile.email }})!
 
-{% include reading-contents.html %}
+<div id="contents" markdown="1">
 
 {% include reading-heading.html section="ltt" %}
 
@@ -234,5 +234,7 @@ A lot of very good mathematics does not lie in a book yet. This very short subse
 {% include resources.html items=site.data.readings.stories icon="ice-cream" %}
 
 </details>
+
+</div>
 
 <div class="centred"><img src="https://media.giphy.com/media/jay84kEMtZ2kU/giphy.gif" width="480" height="350" alt=""></div>

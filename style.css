@@ -527,13 +527,11 @@ ul.fa-ul { padding-left: 0; }
   text-align: left;
 }
 .with-parent .parent-link { font-size: 17px; white-space: nowrap; }
-:is(.library, .projects) h2 {
-  margin: 1.6rem 0 .45rem;
+.parent-link:hover { text-decoration: underline; text-underline-offset: .15em; }
+.library h2 {
+  margin: 1.6rem 0 .25rem;
   font-size: 23px;
   text-align: left;
-}
-.library h2 {
-  margin-bottom: .25rem;
 }
 .library section + section { margin-top: 1.4rem; }
 .library li {
@@ -561,10 +559,7 @@ ul.fa-ul { padding-left: 0; }
 }
 .library .copies em { display: block; white-space: normal; font-size: 15px; color: var(--heading-color); }
 
-.projects section > details:first-of-type { margin-top: .5rem; }
-.projects section > p:last-of-type { margin-bottom: .3rem; }
-.projects section > h2 + p { margin-top: .5rem; }
-.projects > section > details > summary { font-size: 20px; }
+.project-area > p { margin: .28em 0 .72em; }
 .projects .expandable__content ul { padding-left: 1.2em; list-style: disc; }
 .projects .expandable__content li {
   margin: .4rem 0;
@@ -574,21 +569,8 @@ ul.fa-ul { padding-left: 0; }
 }
 .projects .question p { font-style: italic; }
 
-.permalink, .reading-tools { text-align: right; font-size: 16px; }
-.reading-tools + details:first-of-type { margin-top: .2rem; }
-.reading-tools button:disabled { opacity: .55; cursor: default; }
-.reading-tools button {
-  padding: .4rem 0;
-  border: none;
-  background: none;
-  color: var(--link-color);
-  font: inherit;
-  cursor: pointer;
-}
-.reading-tools button:enabled:hover, .parent-link:hover, .permalink a:hover { text-decoration: underline; text-underline-offset: .15em; }
-.reading-tools button:focus-visible { outline: 2px solid var(--focus-color); }
-.reading summary::before { flex-basis: 0; }
-.reading summary :is(h2,h3) { min-width: 0; color: inherit; font: inherit; }
+:is(.reading, .project-area) summary::before { flex-basis: 0; }
+:is(.reading, .project-area) summary :is(h2,h3) { min-width: 0; color: inherit; font: inherit; }
 .reading > summary h2 {
   display: flex;
   align-items: center;
@@ -596,8 +578,8 @@ ul.fa-ul { padding-left: 0; }
 }
 /* WebKit needs the icon width when measuring the heading, before flex layout. */
 .reading > summary i { text-align: center; width: 1.4rem; flex: none; font-size: 17px; }
-.reading[open] { padding-bottom: .65rem; }
-.reading-topic { margin-left: 2rem; }
+.reading[open], .project-area[open] { padding-bottom: .65rem; }
+.reading-topic, .project-area > .project { margin-left: 2rem; }
 .reading-topic[open] { margin-bottom: 1.3rem; }
 .reading-topic > summary + p { margin-top: .5em; }
 .reading ul { margin-block: 1rem 1.5rem; text-align: left; }
@@ -608,7 +590,7 @@ ul.fa-ul { padding-left: 0; }
   main details > summary { font-size: 20px; gap: .5rem; }
   main details p { text-align: left; line-height: 1.35; }
   main details .fa-ul { --fa-li-margin: 1.65em; --fa-li-width: 1.8em; }
-  .reading-topic { margin-left: 1rem; }
+  .reading-topic, .project-area > .project { margin-left: 1rem; }
   .with-parent ~ p, .reading-topic > p, .projects p, .library p { line-height: 1.35; }
   .library li { grid-template-columns: minmax(0, 1fr) max-content; gap: 2px 14px; padding: 7px 0; }
   .library .author { grid-column: 1; grid-row: 2; }

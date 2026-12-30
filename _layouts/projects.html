@@ -6,19 +6,21 @@ layout: page
   {% for area in page.areas %}
     {% assign projects = site.projects | where: "area", area[0] | sort: "order" %}
     {% if projects.size > 0 %}
-      <section>
-        <h2 id="{{ area[0] | slugify }}">{{ area[0] | escape }}</h2>
+      <details class="expandable project-area" name="sections" id="{{ area[0] | slugify }}">
+        <summary aria-label="{{ area[0] | escape }}, {{ projects.size }} project{% if projects.size != 1 %}s{% endif %}">
+          <h2>{{ area[0] | escape }}</h2>
+          <span class="section-count">{{ projects.size }}</span>
+        </summary>
         {{ area[1] | markdownify }}
         {% for project in projects %}
-          <details class="expandable" name="sections" id="{{ project.slug }}">
-            <summary>{{ project.title | escape }}</summary>
+          <details class="expandable project" name="topics" id="{{ project.slug }}">
+            <summary><h3>{{ project.title | escape }}</h3></summary>
             <div class="expandable__content">
               {{ project.content | markdownify }}
-              <p class="permalink"><a href="#{{ project.slug }}" aria-label="Link to {{ project.title | escape }}">Link to this project</a></p>
             </div>
           </details>
         {% endfor %}
-      </section>
+      </details>
     {% endif %}
   {% endfor %}
 </article>

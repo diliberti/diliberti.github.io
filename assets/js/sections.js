@@ -1,23 +1,11 @@
 // The native details groups work without JS. Keep a single open path
 // in older browsers too, and clear nested topics when changing sections.
 const sections = Array.from(document.querySelectorAll('main details'));
-const button = document.querySelector('.reading-tools button');
 
 function closeOutside(target) {
   for (const section of sections) {
     if (section.open && !section.contains(target)) section.open = false;
   }
-}
-
-if (button) {
-  const updateButton = () => { button.disabled = !sections.some(section => section.open); };
-  for (const section of sections) section.addEventListener('toggle', updateButton);
-  button.addEventListener('click', () => {
-    closeOutside(null);
-    sections[0].querySelector('summary').focus({ preventScroll: true });
-  });
-  button.hidden = false;
-  updateButton();
 }
 
 function revealSection() {
